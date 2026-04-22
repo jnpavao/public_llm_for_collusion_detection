@@ -1,0 +1,1065 @@
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 289658.75,\n    "Consortium": 0.0,\n    "Tender": 131,\n    "Date": 939600000,\n    "Winner": 1.0,\n    "Number_bids": 12,\n    "CV": 0.0529,\n    "SPD": 0.1887,\n    "DIFFP": 0.0366,\n    "RD": 0.7399,\n    "KURT": -0.0047,\n    "SKEW": 0.8007,\n    "KSTEST": 0.2726\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 320360.75,\n    "Consortium": 0.0,\n    "Tender": 131,\n    "Date": 939600000,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.0529,\n    "SPD": 0.1887,\n    "DIFFP": 0.0366,\n    "RD": 0.7399,\n    "KURT": -0.0047,\n    "SKEW": 0.8007,\n    "KSTEST": 0.2726\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 344322.5,\n    "Consortium": 0.0,\n    "Tender": 131,\n    "Date": 939600000,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.0529,\n    "SPD": 0.1887,\n    "DIFFP": 0.0366,\n    "RD": 0.7399,\n    "KURT": -0.0047,\n    "SKEW": 0.8007,\n    "KSTEST": 0.2726\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 307681.15,\n    "Consortium": 0.0,\n    "Tender": 131,\n    "Date": 939600000,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.0529,\n    "SPD": 0.1887,\n    "DIFFP": 0.0366,\n    "RD": 0.7399,\n    "KURT": -0.0047,\n    "SKEW": 0.8007,\n    "KSTEST": 0.2726\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 311201.75,\n    "Consortium": 0.0,\n    "Tender": 131,\n    "Date": 939600000,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.0529,\n    "SPD": 0.1887,\n    "DIFFP": 0.0366,\n    "RD": 0.7399,\n    "KURT": -0.0047,\n    "SKEW": 0.8007,\n    "KSTEST": 0.2726\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 342833.65,\n    "Consortium": 0.0,\n    "Tender": 131,\n    "Date": 939600000,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.0529,\n    "SPD": 0.1887,\n    "DIFFP": 0.0366,\n    "RD": 0.7399,\n    "KURT": -0.0047,\n    "SKEW": 0.8007,\n    "KSTEST": 0.2726\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 300247.5,\n    "Consortium": 0.0,\n    "Tender": 131,\n    "Date": 939600000,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.0529,\n    "SPD": 0.1887,\n    "DIFFP": 0.0366,\n    "RD": 0.7399,\n    "KURT": -0.0047,\n    "SKEW": 0.8007,\n    "KSTEST": 0.2726\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 306407.25,\n    "Consortium": 0.0,\n    "Tender": 131,\n    "Date": 939600000,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.0529,\n    "SPD": 0.1887,\n    "DIFFP": 0.0366,\n    "RD": 0.7399,\n    "KURT": -0.0047,\n    "SKEW": 0.8007,\n    "KSTEST": 0.2726\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 309573.15,\n    "Consortium": 0.0,\n    "Tender": 131,\n    "Date": 939600000,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.0529,\n    "SPD": 0.1887,\n    "DIFFP": 0.0366,\n    "RD": 0.7399,\n    "KURT": -0.0047,\n    "SKEW": 0.8007,\n    "KSTEST": 0.2726\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 327627.75,\n    "Consortium": 0.0,\n    "Tender": 131,\n    "Date": 939600000,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.0529,\n    "SPD": 0.1887,\n    "DIFFP": 0.0366,\n    "RD": 0.7399,\n    "KURT": -0.0047,\n    "SKEW": 0.8007,\n    "KSTEST": 0.2726\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 304956.0,\n    "Consortium": 0.0,\n    "Tender": 131,\n    "Date": 939600000,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.0529,\n    "SPD": 0.1887,\n    "DIFFP": 0.0366,\n    "RD": 0.7399,\n    "KURT": -0.0047,\n    "SKEW": 0.8007,\n    "KSTEST": 0.2726\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 305450.5,\n    "Consortium": 0.0,\n    "Tender": 131,\n    "Date": 939600000,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.0529,\n    "SPD": 0.1887,\n    "DIFFP": 0.0366,\n    "RD": 0.7399,\n    "KURT": -0.0047,\n    "SKEW": 0.8007,\n    "KSTEST": 0.2726\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3552939.5,\n    "Consortium": 3.0,\n    "Tender": 134,\n    "Date": 942364800,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0194,\n    "SPD": 0.051,\n    "DIFFP": 0.0293,\n    "RD": 1.6842,\n    "KURT": -1.2354,\n    "SKEW": -0.4788,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3604872.75,\n    "Consortium": 4.0,\n    "Tender": 134,\n    "Date": 942364800,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0194,\n    "SPD": 0.051,\n    "DIFFP": 0.0293,\n    "RD": 1.6842,\n    "KURT": -1.2354,\n    "SKEW": -0.4788,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3552939.5,\n    "Consortium": 3.0,\n    "Tender": 134,\n    "Date": 942364800,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0194,\n    "SPD": 0.051,\n    "DIFFP": 0.0293,\n    "RD": 1.6842,\n    "KURT": -1.2354,\n    "SKEW": -0.4788,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3429959.5,\n    "Consortium": 1.0,\n    "Tender": 134,\n    "Date": 942364800,\n    "Winner": 1.0,\n    "Number_bids": 10,\n    "CV": 0.0194,\n    "SPD": 0.051,\n    "DIFFP": 0.0293,\n    "RD": 1.6842,\n    "KURT": -1.2354,\n    "SKEW": -0.4788,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3429959.5,\n    "Consortium": 1.0,\n    "Tender": 134,\n    "Date": 942364800,\n    "Winner": 1.0,\n    "Number_bids": 10,\n    "CV": 0.0194,\n    "SPD": 0.051,\n    "DIFFP": 0.0293,\n    "RD": 1.6842,\n    "KURT": -1.2354,\n    "SKEW": -0.4788,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3530574.1,\n    "Consortium": 2.0,\n    "Tender": 134,\n    "Date": 942364800,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0194,\n    "SPD": 0.051,\n    "DIFFP": 0.0293,\n    "RD": 1.6842,\n    "KURT": -1.2354,\n    "SKEW": -0.4788,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3429959.5,\n    "Consortium": 1.0,\n    "Tender": 134,\n    "Date": 942364800,\n    "Winner": 1.0,\n    "Number_bids": 10,\n    "CV": 0.0194,\n    "SPD": 0.051,\n    "DIFFP": 0.0293,\n    "RD": 1.6842,\n    "KURT": -1.2354,\n    "SKEW": -0.4788,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3604872.75,\n    "Consortium": 4.0,\n    "Tender": 134,\n    "Date": 942364800,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0194,\n    "SPD": 0.051,\n    "DIFFP": 0.0293,\n    "RD": 1.6842,\n    "KURT": -1.2354,\n    "SKEW": -0.4788,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3552939.5,\n    "Consortium": 3.0,\n    "Tender": 134,\n    "Date": 942364800,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0194,\n    "SPD": 0.051,\n    "DIFFP": 0.0293,\n    "RD": 1.6842,\n    "KURT": -1.2354,\n    "SKEW": -0.4788,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3530574.1,\n    "Consortium": 2.0,\n    "Tender": 134,\n    "Date": 942364800,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0194,\n    "SPD": 0.051,\n    "DIFFP": 0.0293,\n    "RD": 1.6842,\n    "KURT": -1.2354,\n    "SKEW": -0.4788,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3543291.35,\n    "Consortium": 2.0,\n    "Tender": 135,\n    "Date": 942364800,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0303,\n    "SPD": 0.0718,\n    "DIFFP": 0.0311,\n    "RD": 1.1406,\n    "KURT": -1.7381,\n    "SKEW": -0.4664,\n    "KSTEST": 0.4142\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3683202.65,\n    "Consortium": 3.0,\n    "Tender": 135,\n    "Date": 942364800,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0303,\n    "SPD": 0.0718,\n    "DIFFP": 0.0311,\n    "RD": 1.1406,\n    "KURT": -1.7381,\n    "SKEW": -0.4664,\n    "KSTEST": 0.4142\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3683202.65,\n    "Consortium": 3.0,\n    "Tender": 135,\n    "Date": 942364800,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0303,\n    "SPD": 0.0718,\n    "DIFFP": 0.0311,\n    "RD": 1.1406,\n    "KURT": -1.7381,\n    "SKEW": -0.4664,\n    "KSTEST": 0.4142\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3436371.9,\n    "Consortium": 1.0,\n    "Tender": 135,\n    "Date": 942364800,\n    "Winner": 1.0,\n    "Number_bids": 8,\n    "CV": 0.0303,\n    "SPD": 0.0718,\n    "DIFFP": 0.0311,\n    "RD": 1.1406,\n    "KURT": -1.7381,\n    "SKEW": -0.4664,\n    "KSTEST": 0.4142\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3683202.65,\n    "Consortium": 3.0,\n    "Tender": 135,\n    "Date": 942364800,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0303,\n    "SPD": 0.0718,\n    "DIFFP": 0.0311,\n    "RD": 1.1406,\n    "KURT": -1.7381,\n    "SKEW": -0.4664,\n    "KSTEST": 0.4142\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3543291.35,\n    "Consortium": 2.0,\n    "Tender": 135,\n    "Date": 942364800,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0303,\n    "SPD": 0.0718,\n    "DIFFP": 0.0311,\n    "RD": 1.1406,\n    "KURT": -1.7381,\n    "SKEW": -0.4664,\n    "KSTEST": 0.4142\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3662019.75,\n    "Consortium": 0.0,\n    "Tender": 135,\n    "Date": 942364800,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0303,\n    "SPD": 0.0718,\n    "DIFFP": 0.0311,\n    "RD": 1.1406,\n    "KURT": -1.7381,\n    "SKEW": -0.4664,\n    "KSTEST": 0.4142\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3436371.9,\n    "Consortium": 1.0,\n    "Tender": 135,\n    "Date": 942364800,\n    "Winner": 1.0,\n    "Number_bids": 8,\n    "CV": 0.0303,\n    "SPD": 0.0718,\n    "DIFFP": 0.0311,\n    "RD": 1.1406,\n    "KURT": -1.7381,\n    "SKEW": -0.4664,\n    "KSTEST": 0.4142\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3499380.3,\n    "Consortium": 1.0,\n    "Tender": 138,\n    "Date": 942364800,\n    "Winner": 1.0,\n    "Number_bids": 7,\n    "CV": 0.0354,\n    "SPD": 0.0799,\n    "DIFFP": 0.029,\n    "RD": 1.7321,\n    "KURT": -2.2652,\n    "SKEW": -0.0109,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3779012.0,\n    "Consortium": 3.0,\n    "Tender": 138,\n    "Date": 942364800,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0354,\n    "SPD": 0.0799,\n    "DIFFP": 0.029,\n    "RD": 1.7321,\n    "KURT": -2.2652,\n    "SKEW": -0.0109,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3779012.0,\n    "Consortium": 3.0,\n    "Tender": 138,\n    "Date": 942364800,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0354,\n    "SPD": 0.0799,\n    "DIFFP": 0.029,\n    "RD": 1.7321,\n    "KURT": -2.2652,\n    "SKEW": -0.0109,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3499380.3,\n    "Consortium": 1.0,\n    "Tender": 138,\n    "Date": 942364800,\n    "Winner": 1.0,\n    "Number_bids": 7,\n    "CV": 0.0354,\n    "SPD": 0.0799,\n    "DIFFP": 0.029,\n    "RD": 1.7321,\n    "KURT": -2.2652,\n    "SKEW": -0.0109,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3779012.0,\n    "Consortium": 3.0,\n    "Tender": 138,\n    "Date": 942364800,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0354,\n    "SPD": 0.0799,\n    "DIFFP": 0.029,\n    "RD": 1.7321,\n    "KURT": -2.2652,\n    "SKEW": -0.0109,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3600959.75,\n    "Consortium": 2.0,\n    "Tender": 138,\n    "Date": 942364800,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0354,\n    "SPD": 0.0799,\n    "DIFFP": 0.029,\n    "RD": 1.7321,\n    "KURT": -2.2652,\n    "SKEW": -0.0109,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3600959.75,\n    "Consortium": 2.0,\n    "Tender": 138,\n    "Date": 942364800,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0354,\n    "SPD": 0.0799,\n    "DIFFP": 0.029,\n    "RD": 1.7321,\n    "KURT": -2.2652,\n    "SKEW": -0.0109,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1559830.4,\n    "Consortium": 0.0,\n    "Tender": 141,\n    "Date": 950227200,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0254,\n    "SPD": 0.089,\n    "DIFFP": 0.0392,\n    "RD": 1.5881,\n    "KURT": 0.4379,\n    "SKEW": -0.4593,\n    "KSTEST": 0.2868\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1546813.2,\n    "Consortium": 0.0,\n    "Tender": 141,\n    "Date": 950227200,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0254,\n    "SPD": 0.089,\n    "DIFFP": 0.0392,\n    "RD": 1.5881,\n    "KURT": 0.4379,\n    "SKEW": -0.4593,\n    "KSTEST": 0.2868\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1527540.6,\n    "Consortium": 0.0,\n    "Tender": 141,\n    "Date": 950227200,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0254,\n    "SPD": 0.089,\n    "DIFFP": 0.0392,\n    "RD": 1.5881,\n    "KURT": 0.4379,\n    "SKEW": -0.4593,\n    "KSTEST": 0.2868\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1533446.65,\n    "Consortium": 2.0,\n    "Tender": 141,\n    "Date": 950227200,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0254,\n    "SPD": 0.089,\n    "DIFFP": 0.0392,\n    "RD": 1.5881,\n    "KURT": 0.4379,\n    "SKEW": -0.4593,\n    "KSTEST": 0.2868\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1469896.95,\n    "Consortium": 1.0,\n    "Tender": 141,\n    "Date": 950227200,\n    "Winner": 1.0,\n    "Number_bids": 13,\n    "CV": 0.0254,\n    "SPD": 0.089,\n    "DIFFP": 0.0392,\n    "RD": 1.5881,\n    "KURT": 0.4379,\n    "SKEW": -0.4593,\n    "KSTEST": 0.2868\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1546599.3,\n    "Consortium": 3.0,\n    "Tender": 141,\n    "Date": 950227200,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0254,\n    "SPD": 0.089,\n    "DIFFP": 0.0392,\n    "RD": 1.5881,\n    "KURT": 0.4379,\n    "SKEW": -0.4593,\n    "KSTEST": 0.2868\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1529347.7,\n    "Consortium": 0.0,\n    "Tender": 141,\n    "Date": 950227200,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0254,\n    "SPD": 0.089,\n    "DIFFP": 0.0392,\n    "RD": 1.5881,\n    "KURT": 0.4379,\n    "SKEW": -0.4593,\n    "KSTEST": 0.2868\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1598088.55,\n    "Consortium": 0.0,\n    "Tender": 141,\n    "Date": 950227200,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0254,\n    "SPD": 0.089,\n    "DIFFP": 0.0392,\n    "RD": 1.5881,\n    "KURT": 0.4379,\n    "SKEW": -0.4593,\n    "KSTEST": 0.2868\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1469896.95,\n    "Consortium": 1.0,\n    "Tender": 141,\n    "Date": 950227200,\n    "Winner": 1.0,\n    "Number_bids": 13,\n    "CV": 0.0254,\n    "SPD": 0.089,\n    "DIFFP": 0.0392,\n    "RD": 1.5881,\n    "KURT": 0.4379,\n    "SKEW": -0.4593,\n    "KSTEST": 0.2868\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1533446.65,\n    "Consortium": 2.0,\n    "Tender": 141,\n    "Date": 950227200,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0254,\n    "SPD": 0.089,\n    "DIFFP": 0.0392,\n    "RD": 1.5881,\n    "KURT": 0.4379,\n    "SKEW": -0.4593,\n    "KSTEST": 0.2868\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1565346.2,\n    "Consortium": 0.0,\n    "Tender": 141,\n    "Date": 950227200,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0254,\n    "SPD": 0.089,\n    "DIFFP": 0.0392,\n    "RD": 1.5881,\n    "KURT": 0.4379,\n    "SKEW": -0.4593,\n    "KSTEST": 0.2868\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1546599.3,\n    "Consortium": 3.0,\n    "Tender": 141,\n    "Date": 950227200,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0254,\n    "SPD": 0.089,\n    "DIFFP": 0.0392,\n    "RD": 1.5881,\n    "KURT": 0.4379,\n    "SKEW": -0.4593,\n    "KSTEST": 0.2868\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1600700.25,\n    "Consortium": 0.0,\n    "Tender": 141,\n    "Date": 950227200,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0254,\n    "SPD": 0.089,\n    "DIFFP": 0.0392,\n    "RD": 1.5881,\n    "KURT": 0.4379,\n    "SKEW": -0.4593,\n    "KSTEST": 0.2868\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3100300.0,\n    "Consortium": 4.0,\n    "Tender": 143,\n    "Date": 950832000,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0222,\n    "SPD": 0.0582,\n    "DIFFP": 0.0103,\n    "RD": 1.1631,\n    "KURT": -0.4484,\n    "SKEW": 1.0092,\n    "KSTEST": 0.4483\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2929676.0,\n    "Consortium": 1.0,\n    "Tender": 143,\n    "Date": 950832000,\n    "Winner": 1.0,\n    "Number_bids": 13,\n    "CV": 0.0222,\n    "SPD": 0.0582,\n    "DIFFP": 0.0103,\n    "RD": 1.1631,\n    "KURT": -0.4484,\n    "SKEW": 1.0092,\n    "KSTEST": 0.4483\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2929676.0,\n    "Consortium": 1.0,\n    "Tender": 143,\n    "Date": 950832000,\n    "Winner": 1.0,\n    "Number_bids": 13,\n    "CV": 0.0222,\n    "SPD": 0.0582,\n    "DIFFP": 0.0103,\n    "RD": 1.1631,\n    "KURT": -0.4484,\n    "SKEW": 1.0092,\n    "KSTEST": 0.4483\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2984431.1,\n    "Consortium": 3.0,\n    "Tender": 143,\n    "Date": 950832000,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0222,\n    "SPD": 0.0582,\n    "DIFFP": 0.0103,\n    "RD": 1.1631,\n    "KURT": -0.4484,\n    "SKEW": 1.0092,\n    "KSTEST": 0.4483\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2959727.6,\n    "Consortium": 2.0,\n    "Tender": 143,\n    "Date": 950832000,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0222,\n    "SPD": 0.0582,\n    "DIFFP": 0.0103,\n    "RD": 1.1631,\n    "KURT": -0.4484,\n    "SKEW": 1.0092,\n    "KSTEST": 0.4483\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2984431.1,\n    "Consortium": 3.0,\n    "Tender": 143,\n    "Date": 950832000,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0222,\n    "SPD": 0.0582,\n    "DIFFP": 0.0103,\n    "RD": 1.1631,\n    "KURT": -0.4484,\n    "SKEW": 1.0092,\n    "KSTEST": 0.4483\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2929676.0,\n    "Consortium": 1.0,\n    "Tender": 143,\n    "Date": 950832000,\n    "Winner": 1.0,\n    "Number_bids": 13,\n    "CV": 0.0222,\n    "SPD": 0.0582,\n    "DIFFP": 0.0103,\n    "RD": 1.1631,\n    "KURT": -0.4484,\n    "SKEW": 1.0092,\n    "KSTEST": 0.4483\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2984431.1,\n    "Consortium": 3.0,\n    "Tender": 143,\n    "Date": 950832000,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0222,\n    "SPD": 0.0582,\n    "DIFFP": 0.0103,\n    "RD": 1.1631,\n    "KURT": -0.4484,\n    "SKEW": 1.0092,\n    "KSTEST": 0.4483\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2984431.1,\n    "Consortium": 3.0,\n    "Tender": 143,\n    "Date": 950832000,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0222,\n    "SPD": 0.0582,\n    "DIFFP": 0.0103,\n    "RD": 1.1631,\n    "KURT": -0.4484,\n    "SKEW": 1.0092,\n    "KSTEST": 0.4483\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3100300.0,\n    "Consortium": 4.0,\n    "Tender": 143,\n    "Date": 950832000,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0222,\n    "SPD": 0.0582,\n    "DIFFP": 0.0103,\n    "RD": 1.1631,\n    "KURT": -0.4484,\n    "SKEW": 1.0092,\n    "KSTEST": 0.4483\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3100300.0,\n    "Consortium": 4.0,\n    "Tender": 143,\n    "Date": 950832000,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0222,\n    "SPD": 0.0582,\n    "DIFFP": 0.0103,\n    "RD": 1.1631,\n    "KURT": -0.4484,\n    "SKEW": 1.0092,\n    "KSTEST": 0.4483\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2959727.6,\n    "Consortium": 2.0,\n    "Tender": 143,\n    "Date": 950832000,\n    "Winner": 0.0,\n    "Number_bids": 13,\n    "CV": 0.0222,\n    "SPD": 0.0582,\n    "DIFFP": 0.0103,\n    "RD": 1.1631,\n    "KURT": -0.4484,\n    "SKEW": 1.0092,\n    "KSTEST": 0.4483\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2929676.0,\n    "Consortium": 1.0,\n    "Tender": 143,\n    "Date": 950832000,\n    "Winner": 1.0,\n    "Number_bids": 13,\n    "CV": 0.0222,\n    "SPD": 0.0582,\n    "DIFFP": 0.0103,\n    "RD": 1.1631,\n    "KURT": -0.4484,\n    "SKEW": 1.0092,\n    "KSTEST": 0.4483\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 305415.0,\n    "Consortium": 0.0,\n    "Tender": 144,\n    "Date": 951868800,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0317,\n    "SPD": 0.1211,\n    "DIFFP": 0.0526,\n    "RD": 2.093,\n    "KURT": 2.3395,\n    "SKEW": -0.0025,\n    "KSTEST": 0.3094\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 306144.95,\n    "Consortium": 0.0,\n    "Tender": 144,\n    "Date": 951868800,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0317,\n    "SPD": 0.1211,\n    "DIFFP": 0.0526,\n    "RD": 2.093,\n    "KURT": 2.3395,\n    "SKEW": -0.0025,\n    "KSTEST": 0.3094\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 308551.9,\n    "Consortium": 0.0,\n    "Tender": 144,\n    "Date": 951868800,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0317,\n    "SPD": 0.1211,\n    "DIFFP": 0.0526,\n    "RD": 2.093,\n    "KURT": 2.3395,\n    "SKEW": -0.0025,\n    "KSTEST": 0.3094\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 313496.9,\n    "Consortium": 0.0,\n    "Tender": 144,\n    "Date": 951868800,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0317,\n    "SPD": 0.1211,\n    "DIFFP": 0.0526,\n    "RD": 2.093,\n    "KURT": 2.3395,\n    "SKEW": -0.0025,\n    "KSTEST": 0.3094\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 306553.45,\n    "Consortium": 0.0,\n    "Tender": 144,\n    "Date": 951868800,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0317,\n    "SPD": 0.1211,\n    "DIFFP": 0.0526,\n    "RD": 2.093,\n    "KURT": 2.3395,\n    "SKEW": -0.0025,\n    "KSTEST": 0.3094\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 324946.7,\n    "Consortium": 0.0,\n    "Tender": 144,\n    "Date": 951868800,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0317,\n    "SPD": 0.1211,\n    "DIFFP": 0.0526,\n    "RD": 2.093,\n    "KURT": 2.3395,\n    "SKEW": -0.0025,\n    "KSTEST": 0.3094\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 289846.9,\n    "Consortium": 0.0,\n    "Tender": 144,\n    "Date": 951868800,\n    "Winner": 1.0,\n    "Number_bids": 8,\n    "CV": 0.0317,\n    "SPD": 0.1211,\n    "DIFFP": 0.0526,\n    "RD": 2.093,\n    "KURT": 2.3395,\n    "SKEW": -0.0025,\n    "KSTEST": 0.3094\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 305092.5,\n    "Consortium": 0.0,\n    "Tender": 144,\n    "Date": 951868800,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0317,\n    "SPD": 0.1211,\n    "DIFFP": 0.0526,\n    "RD": 2.093,\n    "KURT": 2.3395,\n    "SKEW": -0.0025,\n    "KSTEST": 0.3094\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 766621.2,\n    "Consortium": 0.0,\n    "Tender": 153,\n    "Date": 959299200,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0239,\n    "SPD": 0.065,\n    "DIFFP": 0.0542,\n    "RD": 2.0089,\n    "KURT": 5.4352,\n    "SKEW": -2.3063,\n    "KSTEST": 0.667\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 768293.9,\n    "Consortium": 0.0,\n    "Tender": 153,\n    "Date": 959299200,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0239,\n    "SPD": 0.065,\n    "DIFFP": 0.0542,\n    "RD": 2.0089,\n    "KURT": 5.4352,\n    "SKEW": -2.3063,\n    "KSTEST": 0.667\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 721796.9,\n    "Consortium": 0.0,\n    "Tender": 153,\n    "Date": 959299200,\n    "Winner": 1.0,\n    "Number_bids": 6,\n    "CV": 0.0239,\n    "SPD": 0.065,\n    "DIFFP": 0.0542,\n    "RD": 2.0089,\n    "KURT": 5.4352,\n    "SKEW": -2.3063,\n    "KSTEST": 0.667\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 763584.3,\n    "Consortium": 0.0,\n    "Tender": 153,\n    "Date": 959299200,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0239,\n    "SPD": 0.065,\n    "DIFFP": 0.0542,\n    "RD": 2.0089,\n    "KURT": 5.4352,\n    "SKEW": -2.3063,\n    "KSTEST": 0.667\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 760892.5,\n    "Consortium": 0.0,\n    "Tender": 153,\n    "Date": 959299200,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0239,\n    "SPD": 0.065,\n    "DIFFP": 0.0542,\n    "RD": 2.0089,\n    "KURT": 5.4352,\n    "SKEW": -2.3063,\n    "KSTEST": 0.667\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 768693.8,\n    "Consortium": 0.0,\n    "Tender": 153,\n    "Date": 959299200,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0239,\n    "SPD": 0.065,\n    "DIFFP": 0.0542,\n    "RD": 2.0089,\n    "KURT": 5.4352,\n    "SKEW": -2.3063,\n    "KSTEST": 0.667\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1555487.4,\n    "Consortium": 0.0,\n    "Tender": 154,\n    "Date": 960940800,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0267,\n    "SPD": 0.0679,\n    "DIFFP": 0.046,\n    "RD": 1.6761,\n    "KURT": -0.0531,\n    "SKEW": -1.2072,\n    "KSTEST": 0.4554\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1472271.6,\n    "Consortium": 1.0,\n    "Tender": 154,\n    "Date": 960940800,\n    "Winner": 1.0,\n    "Number_bids": 9,\n    "CV": 0.0267,\n    "SPD": 0.0679,\n    "DIFFP": 0.046,\n    "RD": 1.6761,\n    "KURT": -0.0531,\n    "SKEW": -1.2072,\n    "KSTEST": 0.4554\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1540042.85,\n    "Consortium": 2.0,\n    "Tender": 154,\n    "Date": 960940800,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0267,\n    "SPD": 0.0679,\n    "DIFFP": 0.046,\n    "RD": 1.6761,\n    "KURT": -0.0531,\n    "SKEW": -1.2072,\n    "KSTEST": 0.4554\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1572278.9,\n    "Consortium": 3.0,\n    "Tender": 154,\n    "Date": 960940800,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0267,\n    "SPD": 0.0679,\n    "DIFFP": 0.046,\n    "RD": 1.6761,\n    "KURT": -0.0531,\n    "SKEW": -1.2072,\n    "KSTEST": 0.4554\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1572278.9,\n    "Consortium": 3.0,\n    "Tender": 154,\n    "Date": 960940800,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0267,\n    "SPD": 0.0679,\n    "DIFFP": 0.046,\n    "RD": 1.6761,\n    "KURT": -0.0531,\n    "SKEW": -1.2072,\n    "KSTEST": 0.4554\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1572278.9,\n    "Consortium": 3.0,\n    "Tender": 154,\n    "Date": 960940800,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0267,\n    "SPD": 0.0679,\n    "DIFFP": 0.046,\n    "RD": 1.6761,\n    "KURT": -0.0531,\n    "SKEW": -1.2072,\n    "KSTEST": 0.4554\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1572278.9,\n    "Consortium": 3.0,\n    "Tender": 154,\n    "Date": 960940800,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0267,\n    "SPD": 0.0679,\n    "DIFFP": 0.046,\n    "RD": 1.6761,\n    "KURT": -0.0531,\n    "SKEW": -1.2072,\n    "KSTEST": 0.4554\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1540042.85,\n    "Consortium": 2.0,\n    "Tender": 154,\n    "Date": 960940800,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0267,\n    "SPD": 0.0679,\n    "DIFFP": 0.046,\n    "RD": 1.6761,\n    "KURT": -0.0531,\n    "SKEW": -1.2072,\n    "KSTEST": 0.4554\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1472271.6,\n    "Consortium": 1.0,\n    "Tender": 154,\n    "Date": 960940800,\n    "Winner": 1.0,\n    "Number_bids": 9,\n    "CV": 0.0267,\n    "SPD": 0.0679,\n    "DIFFP": 0.046,\n    "RD": 1.6761,\n    "KURT": -0.0531,\n    "SKEW": -1.2072,\n    "KSTEST": 0.4554\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 689038.45,\n    "Consortium": 0.0,\n    "Tender": 158,\n    "Date": 963532800,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0329,\n    "SPD": 0.0934,\n    "DIFFP": 0.0479,\n    "RD": 1.4799,\n    "KURT": 1.624,\n    "SKEW": -1.2555,\n    "KSTEST": 0.396\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 705337.6,\n    "Consortium": 1.0,\n    "Tender": 158,\n    "Date": 963532800,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0329,\n    "SPD": 0.0934,\n    "DIFFP": 0.0479,\n    "RD": 1.4799,\n    "KURT": 1.624,\n    "SKEW": -1.2555,\n    "KSTEST": 0.396\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 676001.9,\n    "Consortium": 0.0,\n    "Tender": 158,\n    "Date": 963532800,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0329,\n    "SPD": 0.0934,\n    "DIFFP": 0.0479,\n    "RD": 1.4799,\n    "KURT": 1.624,\n    "SKEW": -1.2555,\n    "KSTEST": 0.396\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 689682.4,\n    "Consortium": 0.0,\n    "Tender": 158,\n    "Date": 963532800,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0329,\n    "SPD": 0.0934,\n    "DIFFP": 0.0479,\n    "RD": 1.4799,\n    "KURT": 1.624,\n    "SKEW": -1.2555,\n    "KSTEST": 0.396\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 645112.9,\n    "Consortium": 0.0,\n    "Tender": 158,\n    "Date": 963532800,\n    "Winner": 1.0,\n    "Number_bids": 6,\n    "CV": 0.0329,\n    "SPD": 0.0934,\n    "DIFFP": 0.0479,\n    "RD": 1.4799,\n    "KURT": 1.624,\n    "SKEW": -1.2555,\n    "KSTEST": 0.396\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 705337.6,\n    "Consortium": 1.0,\n    "Tender": 158,\n    "Date": 963532800,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0329,\n    "SPD": 0.0934,\n    "DIFFP": 0.0479,\n    "RD": 1.4799,\n    "KURT": 1.624,\n    "SKEW": -1.2555,\n    "KSTEST": 0.396\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 883930.6,\n    "Consortium": 0.0,\n    "Tender": 160,\n    "Date": 968976000,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0206,\n    "SPD": 0.071,\n    "DIFFP": 0.0134,\n    "RD": 0.6639,\n    "KURT": 0.7652,\n    "SKEW": -1.0649,\n    "KSTEST": 0.3856\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 884585.25,\n    "Consortium": 0.0,\n    "Tender": 160,\n    "Date": 968976000,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0206,\n    "SPD": 0.071,\n    "DIFFP": 0.0134,\n    "RD": 0.6639,\n    "KURT": 0.7652,\n    "SKEW": -1.0649,\n    "KSTEST": 0.3856\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 860080.65,\n    "Consortium": 0.0,\n    "Tender": 160,\n    "Date": 968976000,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0206,\n    "SPD": 0.071,\n    "DIFFP": 0.0134,\n    "RD": 0.6639,\n    "KURT": 0.7652,\n    "SKEW": -1.0649,\n    "KSTEST": 0.3856\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 848670.6,\n    "Consortium": 0.0,\n    "Tender": 160,\n    "Date": 968976000,\n    "Winner": 1.0,\n    "Number_bids": 10,\n    "CV": 0.0206,\n    "SPD": 0.071,\n    "DIFFP": 0.0134,\n    "RD": 0.6639,\n    "KURT": 0.7652,\n    "SKEW": -1.0649,\n    "KSTEST": 0.3856\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 897501.35,\n    "Consortium": 1.0,\n    "Tender": 160,\n    "Date": 968976000,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0206,\n    "SPD": 0.071,\n    "DIFFP": 0.0134,\n    "RD": 0.6639,\n    "KURT": 0.7652,\n    "SKEW": -1.0649,\n    "KSTEST": 0.3856\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 897262.75,\n    "Consortium": 0.0,\n    "Tender": 160,\n    "Date": 968976000,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0206,\n    "SPD": 0.071,\n    "DIFFP": 0.0134,\n    "RD": 0.6639,\n    "KURT": 0.7652,\n    "SKEW": -1.0649,\n    "KSTEST": 0.3856\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 886969.6,\n    "Consortium": 0.0,\n    "Tender": 160,\n    "Date": 968976000,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0206,\n    "SPD": 0.071,\n    "DIFFP": 0.0134,\n    "RD": 0.6639,\n    "KURT": 0.7652,\n    "SKEW": -1.0649,\n    "KSTEST": 0.3856\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 887119.0,\n    "Consortium": 0.0,\n    "Tender": 160,\n    "Date": 968976000,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0206,\n    "SPD": 0.071,\n    "DIFFP": 0.0134,\n    "RD": 0.6639,\n    "KURT": 0.7652,\n    "SKEW": -1.0649,\n    "KSTEST": 0.3856\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 908884.55,\n    "Consortium": 0.0,\n    "Tender": 160,\n    "Date": 968976000,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0206,\n    "SPD": 0.071,\n    "DIFFP": 0.0134,\n    "RD": 0.6639,\n    "KURT": 0.7652,\n    "SKEW": -1.0649,\n    "KSTEST": 0.3856\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 897501.35,\n    "Consortium": 1.0,\n    "Tender": 160,\n    "Date": 968976000,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0206,\n    "SPD": 0.071,\n    "DIFFP": 0.0134,\n    "RD": 0.6639,\n    "KURT": 0.7652,\n    "SKEW": -1.0649,\n    "KSTEST": 0.3856\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2100173.2,\n    "Consortium": 0.0,\n    "Tender": 164,\n    "Date": 976838400,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0316,\n    "SPD": 0.0668,\n    "DIFFP": 0.0507,\n    "RD": 1.7132,\n    "KURT": -2.6568,\n    "SKEW": -0.265,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1998749.35,\n    "Consortium": 1.0,\n    "Tender": 164,\n    "Date": 976838400,\n    "Winner": 1.0,\n    "Number_bids": 7,\n    "CV": 0.0316,\n    "SPD": 0.0668,\n    "DIFFP": 0.0507,\n    "RD": 1.7132,\n    "KURT": -2.6568,\n    "SKEW": -0.265,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2112871.1,\n    "Consortium": 0.0,\n    "Tender": 164,\n    "Date": 976838400,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0316,\n    "SPD": 0.0668,\n    "DIFFP": 0.0507,\n    "RD": 1.7132,\n    "KURT": -2.6568,\n    "SKEW": -0.265,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2132212.5,\n    "Consortium": 2.0,\n    "Tender": 164,\n    "Date": 976838400,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0316,\n    "SPD": 0.0668,\n    "DIFFP": 0.0507,\n    "RD": 1.7132,\n    "KURT": -2.6568,\n    "SKEW": -0.265,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1998749.35,\n    "Consortium": 1.0,\n    "Tender": 164,\n    "Date": 976838400,\n    "Winner": 1.0,\n    "Number_bids": 7,\n    "CV": 0.0316,\n    "SPD": 0.0668,\n    "DIFFP": 0.0507,\n    "RD": 1.7132,\n    "KURT": -2.6568,\n    "SKEW": -0.265,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1998749.35,\n    "Consortium": 1.0,\n    "Tender": 164,\n    "Date": 976838400,\n    "Winner": 1.0,\n    "Number_bids": 7,\n    "CV": 0.0316,\n    "SPD": 0.0668,\n    "DIFFP": 0.0507,\n    "RD": 1.7132,\n    "KURT": -2.6568,\n    "SKEW": -0.265,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2132212.5,\n    "Consortium": 2.0,\n    "Tender": 164,\n    "Date": 976838400,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0316,\n    "SPD": 0.0668,\n    "DIFFP": 0.0507,\n    "RD": 1.7132,\n    "KURT": -2.6568,\n    "SKEW": -0.265,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 307665.0,\n    "Consortium": 0.0,\n    "Tender": 171,\n    "Date": 983404800,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0241,\n    "SPD": 0.0882,\n    "DIFFP": 0.0546,\n    "RD": 2.2084,\n    "KURT": 4.1336,\n    "SKEW": -1.5841,\n    "KSTEST": 0.5072\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 289804.45,\n    "Consortium": 0.0,\n    "Tender": 171,\n    "Date": 983404800,\n    "Winner": 1.0,\n    "Number_bids": 9,\n    "CV": 0.0241,\n    "SPD": 0.0882,\n    "DIFFP": 0.0546,\n    "RD": 2.2084,\n    "KURT": 4.1336,\n    "SKEW": -1.5841,\n    "KSTEST": 0.5072\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 308343.95,\n    "Consortium": 0.0,\n    "Tender": 171,\n    "Date": 983404800,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0241,\n    "SPD": 0.0882,\n    "DIFFP": 0.0546,\n    "RD": 2.2084,\n    "KURT": 4.1336,\n    "SKEW": -1.5841,\n    "KSTEST": 0.5072\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 307709.1,\n    "Consortium": 0.0,\n    "Tender": 171,\n    "Date": 983404800,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0241,\n    "SPD": 0.0882,\n    "DIFFP": 0.0546,\n    "RD": 2.2084,\n    "KURT": 4.1336,\n    "SKEW": -1.5841,\n    "KSTEST": 0.5072\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 305616.3,\n    "Consortium": 0.0,\n    "Tender": 171,\n    "Date": 983404800,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0241,\n    "SPD": 0.0882,\n    "DIFFP": 0.0546,\n    "RD": 2.2084,\n    "KURT": 4.1336,\n    "SKEW": -1.5841,\n    "KSTEST": 0.5072\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 315151.8,\n    "Consortium": 0.0,\n    "Tender": 171,\n    "Date": 983404800,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0241,\n    "SPD": 0.0882,\n    "DIFFP": 0.0546,\n    "RD": 2.2084,\n    "KURT": 4.1336,\n    "SKEW": -1.5841,\n    "KSTEST": 0.5072\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 306385.6,\n    "Consortium": 0.0,\n    "Tender": 171,\n    "Date": 983404800,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0241,\n    "SPD": 0.0882,\n    "DIFFP": 0.0546,\n    "RD": 2.2084,\n    "KURT": 4.1336,\n    "SKEW": -1.5841,\n    "KSTEST": 0.5072\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 315376.15,\n    "Consortium": 0.0,\n    "Tender": 171,\n    "Date": 983404800,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0241,\n    "SPD": 0.0882,\n    "DIFFP": 0.0546,\n    "RD": 2.2084,\n    "KURT": 4.1336,\n    "SKEW": -1.5841,\n    "KSTEST": 0.5072\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 307149.6,\n    "Consortium": 0.0,\n    "Tender": 171,\n    "Date": 983404800,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0241,\n    "SPD": 0.0882,\n    "DIFFP": 0.0546,\n    "RD": 2.2084,\n    "KURT": 4.1336,\n    "SKEW": -1.5841,\n    "KSTEST": 0.5072\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3999685.7,\n    "Consortium": 0.0,\n    "Tender": 174,\n    "Date": 985910400,\n    "Winner": 1.0,\n    "Number_bids": 6,\n    "CV": 0.029,\n    "SPD": 0.0799,\n    "DIFFP": 0.0681,\n    "RD": 2.0675,\n    "KURT": 5.39,\n    "SKEW": -2.2902,\n    "KSTEST": 0.6857\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 4300831.2,\n    "Consortium": 0.0,\n    "Tender": 174,\n    "Date": 985910400,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.029,\n    "SPD": 0.0799,\n    "DIFFP": 0.0681,\n    "RD": 2.0675,\n    "KURT": 5.39,\n    "SKEW": -2.2902,\n    "KSTEST": 0.6857\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 4272139.65,\n    "Consortium": 1.0,\n    "Tender": 174,\n    "Date": 985910400,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.029,\n    "SPD": 0.0799,\n    "DIFFP": 0.0681,\n    "RD": 2.0675,\n    "KURT": 5.39,\n    "SKEW": -2.2902,\n    "KSTEST": 0.6857\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 4319343.74,\n    "Consortium": 0.0,\n    "Tender": 174,\n    "Date": 985910400,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.029,\n    "SPD": 0.0799,\n    "DIFFP": 0.0681,\n    "RD": 2.0675,\n    "KURT": 5.39,\n    "SKEW": -2.2902,\n    "KSTEST": 0.6857\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 4272139.65,\n    "Consortium": 1.0,\n    "Tender": 174,\n    "Date": 985910400,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.029,\n    "SPD": 0.0799,\n    "DIFFP": 0.0681,\n    "RD": 2.0675,\n    "KURT": 5.39,\n    "SKEW": -2.2902,\n    "KSTEST": 0.6857\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 4318816.5,\n    "Consortium": 0.0,\n    "Tender": 174,\n    "Date": 985910400,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.029,\n    "SPD": 0.0799,\n    "DIFFP": 0.0681,\n    "RD": 2.0675,\n    "KURT": 5.39,\n    "SKEW": -2.2902,\n    "KSTEST": 0.6857\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1060641.2,\n    "Consortium": 0.0,\n    "Tender": 181,\n    "Date": 1002499200,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0338,\n    "SPD": 0.0972,\n    "DIFFP": 0.0564,\n    "RD": 1.8453,\n    "KURT": -0.537,\n    "SKEW": -0.4643,\n    "KSTEST": 0.2943\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1056356.55,\n    "Consortium": 0.0,\n    "Tender": 181,\n    "Date": 1002499200,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0338,\n    "SPD": 0.0972,\n    "DIFFP": 0.0564,\n    "RD": 1.8453,\n    "KURT": -0.537,\n    "SKEW": -0.4643,\n    "KSTEST": 0.2943\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1059858.9,\n    "Consortium": 0.0,\n    "Tender": 181,\n    "Date": 1002499200,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0338,\n    "SPD": 0.0972,\n    "DIFFP": 0.0564,\n    "RD": 1.8453,\n    "KURT": -0.537,\n    "SKEW": -0.4643,\n    "KSTEST": 0.2943\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 999980.6,\n    "Consortium": 1.0,\n    "Tender": 181,\n    "Date": 1002499200,\n    "Winner": 1.0,\n    "Number_bids": 7,\n    "CV": 0.0338,\n    "SPD": 0.0972,\n    "DIFFP": 0.0564,\n    "RD": 1.8453,\n    "KURT": -0.537,\n    "SKEW": -0.4643,\n    "KSTEST": 0.2943\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1097176.2,\n    "Consortium": 0.0,\n    "Tender": 181,\n    "Date": 1002499200,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0338,\n    "SPD": 0.0972,\n    "DIFFP": 0.0564,\n    "RD": 1.8453,\n    "KURT": -0.537,\n    "SKEW": -0.4643,\n    "KSTEST": 0.2943\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 999980.6,\n    "Consortium": 1.0,\n    "Tender": 181,\n    "Date": 1002499200,\n    "Winner": 1.0,\n    "Number_bids": 7,\n    "CV": 0.0338,\n    "SPD": 0.0972,\n    "DIFFP": 0.0564,\n    "RD": 1.8453,\n    "KURT": -0.537,\n    "SKEW": -0.4643,\n    "KSTEST": 0.2943\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1059439.8,\n    "Consortium": 0.0,\n    "Tender": 181,\n    "Date": 1002499200,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0338,\n    "SPD": 0.0972,\n    "DIFFP": 0.0564,\n    "RD": 1.8453,\n    "KURT": -0.537,\n    "SKEW": -0.4643,\n    "KSTEST": 0.2943\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3829989.7,\n    "Consortium": 4.0,\n    "Tender": 186,\n    "Date": 1005868800,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0235,\n    "SPD": 0.0599,\n    "DIFFP": 0.0349,\n    "RD": 1.5848,\n    "KURT": -1.4066,\n    "SKEW": -0.4896,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3829989.7,\n    "Consortium": 4.0,\n    "Tender": 186,\n    "Date": 1005868800,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0235,\n    "SPD": 0.0599,\n    "DIFFP": 0.0349,\n    "RD": 1.5848,\n    "KURT": -1.4066,\n    "SKEW": -0.4896,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3700702.95,\n    "Consortium": 2.0,\n    "Tender": 186,\n    "Date": 1005868800,\n    "Winner": 1.0,\n    "Number_bids": 10,\n    "CV": 0.0235,\n    "SPD": 0.0599,\n    "DIFFP": 0.0349,\n    "RD": 1.5848,\n    "KURT": -1.4066,\n    "SKEW": -0.4896,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3700702.95,\n    "Consortium": 2.0,\n    "Tender": 186,\n    "Date": 1005868800,\n    "Winner": 1.0,\n    "Number_bids": 10,\n    "CV": 0.0235,\n    "SPD": 0.0599,\n    "DIFFP": 0.0349,\n    "RD": 1.5848,\n    "KURT": -1.4066,\n    "SKEW": -0.4896,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3922396.6,\n    "Consortium": 3.0,\n    "Tender": 186,\n    "Date": 1005868800,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0235,\n    "SPD": 0.0599,\n    "DIFFP": 0.0349,\n    "RD": 1.5848,\n    "KURT": -1.4066,\n    "SKEW": -0.4896,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3700702.95,\n    "Consortium": 2.0,\n    "Tender": 186,\n    "Date": 1005868800,\n    "Winner": 1.0,\n    "Number_bids": 10,\n    "CV": 0.0235,\n    "SPD": 0.0599,\n    "DIFFP": 0.0349,\n    "RD": 1.5848,\n    "KURT": -1.4066,\n    "SKEW": -0.4896,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3829989.7,\n    "Consortium": 4.0,\n    "Tender": 186,\n    "Date": 1005868800,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0235,\n    "SPD": 0.0599,\n    "DIFFP": 0.0349,\n    "RD": 1.5848,\n    "KURT": -1.4066,\n    "SKEW": -0.4896,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3885113.2,\n    "Consortium": 1.0,\n    "Tender": 186,\n    "Date": 1005868800,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0235,\n    "SPD": 0.0599,\n    "DIFFP": 0.0349,\n    "RD": 1.5848,\n    "KURT": -1.4066,\n    "SKEW": -0.4896,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3922396.6,\n    "Consortium": 3.0,\n    "Tender": 186,\n    "Date": 1005868800,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0235,\n    "SPD": 0.0599,\n    "DIFFP": 0.0349,\n    "RD": 1.5848,\n    "KURT": -1.4066,\n    "SKEW": -0.4896,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3885113.2,\n    "Consortium": 1.0,\n    "Tender": 186,\n    "Date": 1005868800,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.0235,\n    "SPD": 0.0599,\n    "DIFFP": 0.0349,\n    "RD": 1.5848,\n    "KURT": -1.4066,\n    "SKEW": -0.4896,\n    "KSTEST": 0.3\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3908892.8,\n    "Consortium": 2.0,\n    "Tender": 187,\n    "Date": 1005868800,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.03,\n    "SPD": 0.0698,\n    "DIFFP": 0.0394,\n    "RD": 1.7321,\n    "KURT": -1.5947,\n    "SKEW": -0.5311,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 4023083.3,\n    "Consortium": 1.0,\n    "Tender": 187,\n    "Date": 1005868800,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.03,\n    "SPD": 0.0698,\n    "DIFFP": 0.0394,\n    "RD": 1.7321,\n    "KURT": -1.5947,\n    "SKEW": -0.5311,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 4023083.3,\n    "Consortium": 1.0,\n    "Tender": 187,\n    "Date": 1005868800,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.03,\n    "SPD": 0.0698,\n    "DIFFP": 0.0394,\n    "RD": 1.7321,\n    "KURT": -1.5947,\n    "SKEW": -0.5311,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3760576.95,\n    "Consortium": 3.0,\n    "Tender": 187,\n    "Date": 1005868800,\n    "Winner": 1.0,\n    "Number_bids": 7,\n    "CV": 0.03,\n    "SPD": 0.0698,\n    "DIFFP": 0.0394,\n    "RD": 1.7321,\n    "KURT": -1.5947,\n    "SKEW": -0.5311,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 4023083.3,\n    "Consortium": 1.0,\n    "Tender": 187,\n    "Date": 1005868800,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.03,\n    "SPD": 0.0698,\n    "DIFFP": 0.0394,\n    "RD": 1.7321,\n    "KURT": -1.5947,\n    "SKEW": -0.5311,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3908892.8,\n    "Consortium": 2.0,\n    "Tender": 187,\n    "Date": 1005868800,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.03,\n    "SPD": 0.0698,\n    "DIFFP": 0.0394,\n    "RD": 1.7321,\n    "KURT": -1.5947,\n    "SKEW": -0.5311,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3760576.95,\n    "Consortium": 3.0,\n    "Tender": 187,\n    "Date": 1005868800,\n    "Winner": 1.0,\n    "Number_bids": 7,\n    "CV": 0.03,\n    "SPD": 0.0698,\n    "DIFFP": 0.0394,\n    "RD": 1.7321,\n    "KURT": -1.5947,\n    "SKEW": -0.5311,\n    "KSTEST": 0.4286\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2468171.85,\n    "Consortium": 0.0,\n    "Tender": 193,\n    "Date": 1014336000,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.0167,\n    "SPD": 0.0686,\n    "DIFFP": 0.0506,\n    "RD": 2.9007,\n    "KURT": 9.0018,\n    "SKEW": -2.8314,\n    "KSTEST": 0.646\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2472014.25,\n    "Consortium": 0.0,\n    "Tender": 193,\n    "Date": 1014336000,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.0167,\n    "SPD": 0.0686,\n    "DIFFP": 0.0506,\n    "RD": 2.9007,\n    "KURT": 9.0018,\n    "SKEW": -2.8314,\n    "KSTEST": 0.646\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2476860.55,\n    "Consortium": 0.0,\n    "Tender": 193,\n    "Date": 1014336000,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.0167,\n    "SPD": 0.0686,\n    "DIFFP": 0.0506,\n    "RD": 2.9007,\n    "KURT": 9.0018,\n    "SKEW": -2.8314,\n    "KSTEST": 0.646\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2472406.95,\n    "Consortium": 0.0,\n    "Tender": 193,\n    "Date": 1014336000,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.0167,\n    "SPD": 0.0686,\n    "DIFFP": 0.0506,\n    "RD": 2.9007,\n    "KURT": 9.0018,\n    "SKEW": -2.8314,\n    "KSTEST": 0.646\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2349348.1,\n    "Consortium": 0.0,\n    "Tender": 193,\n    "Date": 1014336000,\n    "Winner": 1.0,\n    "Number_bids": 11,\n    "CV": 0.0167,\n    "SPD": 0.0686,\n    "DIFFP": 0.0506,\n    "RD": 2.9007,\n    "KURT": 9.0018,\n    "SKEW": -2.8314,\n    "KSTEST": 0.646\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2510588.3,\n    "Consortium": 0.0,\n    "Tender": 193,\n    "Date": 1014336000,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.0167,\n    "SPD": 0.0686,\n    "DIFFP": 0.0506,\n    "RD": 2.9007,\n    "KURT": 9.0018,\n    "SKEW": -2.8314,\n    "KSTEST": 0.646\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2484537.25,\n    "Consortium": 0.0,\n    "Tender": 193,\n    "Date": 1014336000,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.0167,\n    "SPD": 0.0686,\n    "DIFFP": 0.0506,\n    "RD": 2.9007,\n    "KURT": 9.0018,\n    "SKEW": -2.8314,\n    "KSTEST": 0.646\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2485573.45,\n    "Consortium": 0.0,\n    "Tender": 193,\n    "Date": 1014336000,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.0167,\n    "SPD": 0.0686,\n    "DIFFP": 0.0506,\n    "RD": 2.9007,\n    "KURT": 9.0018,\n    "SKEW": -2.8314,\n    "KSTEST": 0.646\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2483671.6,\n    "Consortium": 0.0,\n    "Tender": 193,\n    "Date": 1014336000,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.0167,\n    "SPD": 0.0686,\n    "DIFFP": 0.0506,\n    "RD": 2.9007,\n    "KURT": 9.0018,\n    "SKEW": -2.8314,\n    "KSTEST": 0.646\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2477635.25,\n    "Consortium": 1.0,\n    "Tender": 193,\n    "Date": 1014336000,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.0167,\n    "SPD": 0.0686,\n    "DIFFP": 0.0506,\n    "RD": 2.9007,\n    "KURT": 9.0018,\n    "SKEW": -2.8314,\n    "KSTEST": 0.646\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2477635.25,\n    "Consortium": 1.0,\n    "Tender": 193,\n    "Date": 1014336000,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.0167,\n    "SPD": 0.0686,\n    "DIFFP": 0.0506,\n    "RD": 2.9007,\n    "KURT": 9.0018,\n    "SKEW": -2.8314,\n    "KSTEST": 0.646\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1658327.7,\n    "Consortium": 0.0,\n    "Tender": 195,\n    "Date": 1014940800,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0203,\n    "SPD": 0.0548,\n    "DIFFP": 0.0498,\n    "RD": 2.1823,\n    "KURT": 5.8285,\n    "SKEW": -2.4031,\n    "KSTEST": 0.7425\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1659021.3,\n    "Consortium": 0.0,\n    "Tender": 195,\n    "Date": 1014940800,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0203,\n    "SPD": 0.0548,\n    "DIFFP": 0.0498,\n    "RD": 2.1823,\n    "KURT": 5.8285,\n    "SKEW": -2.4031,\n    "KSTEST": 0.7425\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1579601.35,\n    "Consortium": 0.0,\n    "Tender": 195,\n    "Date": 1014940800,\n    "Winner": 1.0,\n    "Number_bids": 6,\n    "CV": 0.0203,\n    "SPD": 0.0548,\n    "DIFFP": 0.0498,\n    "RD": 2.1823,\n    "KURT": 5.8285,\n    "SKEW": -2.4031,\n    "KSTEST": 0.7425\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1666196.75,\n    "Consortium": 0.0,\n    "Tender": 195,\n    "Date": 1014940800,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0203,\n    "SPD": 0.0548,\n    "DIFFP": 0.0498,\n    "RD": 2.1823,\n    "KURT": 5.8285,\n    "SKEW": -2.4031,\n    "KSTEST": 0.7425\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1663662.8,\n    "Consortium": 0.0,\n    "Tender": 195,\n    "Date": 1014940800,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0203,\n    "SPD": 0.0548,\n    "DIFFP": 0.0498,\n    "RD": 2.1823,\n    "KURT": 5.8285,\n    "SKEW": -2.4031,\n    "KSTEST": 0.7425\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1659515.1,\n    "Consortium": 0.0,\n    "Tender": 195,\n    "Date": 1014940800,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0203,\n    "SPD": 0.0548,\n    "DIFFP": 0.0498,\n    "RD": 2.1823,\n    "KURT": 5.8285,\n    "SKEW": -2.4031,\n    "KSTEST": 0.7425\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1429335.25,\n    "Consortium": 1.0,\n    "Tender": 197,\n    "Date": 1016150400,\n    "Winner": 1.0,\n    "Number_bids": 4,\n    "CV": 0.0297,\n    "SPD": 0.0528,\n    "DIFFP": 0.0528,\n    "RD": 0.0,\n    "KURT": -6.0,\n    "SKEW": 0.0,\n    "KSTEST": 0.5\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1504757.6,\n    "Consortium": 2.0,\n    "Tender": 197,\n    "Date": 1016150400,\n    "Winner": 0.0,\n    "Number_bids": 4,\n    "CV": 0.0297,\n    "SPD": 0.0528,\n    "DIFFP": 0.0528,\n    "RD": 0.0,\n    "KURT": -6.0,\n    "SKEW": 0.0,\n    "KSTEST": 0.5\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1504757.6,\n    "Consortium": 2.0,\n    "Tender": 197,\n    "Date": 1016150400,\n    "Winner": 0.0,\n    "Number_bids": 4,\n    "CV": 0.0297,\n    "SPD": 0.0528,\n    "DIFFP": 0.0528,\n    "RD": 0.0,\n    "KURT": -6.0,\n    "SKEW": 0.0,\n    "KSTEST": 0.5\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1429335.25,\n    "Consortium": 1.0,\n    "Tender": 197,\n    "Date": 1016150400,\n    "Winner": 1.0,\n    "Number_bids": 4,\n    "CV": 0.0297,\n    "SPD": 0.0528,\n    "DIFFP": 0.0528,\n    "RD": 0.0,\n    "KURT": -6.0,\n    "SKEW": 0.0,\n    "KSTEST": 0.5\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 123917.55,\n    "Consortium": 0.0,\n    "Tender": 200,\n    "Date": 1019001600,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0276,\n    "SPD": 0.0964,\n    "DIFFP": 0.0538,\n    "RD": 2.0428,\n    "KURT": 3.5442,\n    "SKEW": -1.3823,\n    "KSTEST": 0.4154\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 116003.55,\n    "Consortium": 0.0,\n    "Tender": 200,\n    "Date": 1019001600,\n    "Winner": 1.0,\n    "Number_bids": 7,\n    "CV": 0.0276,\n    "SPD": 0.0964,\n    "DIFFP": 0.0538,\n    "RD": 2.0428,\n    "KURT": 3.5442,\n    "SKEW": -1.3823,\n    "KSTEST": 0.4154\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 124089.7,\n    "Consortium": 0.0,\n    "Tender": 200,\n    "Date": 1019001600,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0276,\n    "SPD": 0.0964,\n    "DIFFP": 0.0538,\n    "RD": 2.0428,\n    "KURT": 3.5442,\n    "SKEW": -1.3823,\n    "KSTEST": 0.4154\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 122244.35,\n    "Consortium": 0.0,\n    "Tender": 200,\n    "Date": 1019001600,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0276,\n    "SPD": 0.0964,\n    "DIFFP": 0.0538,\n    "RD": 2.0428,\n    "KURT": 3.5442,\n    "SKEW": -1.3823,\n    "KSTEST": 0.4154\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 123094.4,\n    "Consortium": 0.0,\n    "Tender": 200,\n    "Date": 1019001600,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0276,\n    "SPD": 0.0964,\n    "DIFFP": 0.0538,\n    "RD": 2.0428,\n    "KURT": 3.5442,\n    "SKEW": -1.3823,\n    "KSTEST": 0.4154\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 127183.2,\n    "Consortium": 0.0,\n    "Tender": 200,\n    "Date": 1019001600,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0276,\n    "SPD": 0.0964,\n    "DIFFP": 0.0538,\n    "RD": 2.0428,\n    "KURT": 3.5442,\n    "SKEW": -1.3823,\n    "KSTEST": 0.4154\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 123207.4,\n    "Consortium": 0.0,\n    "Tender": 200,\n    "Date": 1019001600,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0276,\n    "SPD": 0.0964,\n    "DIFFP": 0.0538,\n    "RD": 2.0428,\n    "KURT": 3.5442,\n    "SKEW": -1.3823,\n    "KSTEST": 0.4154\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 157202.5,\n    "Consortium": 0.0,\n    "Tender": 208,\n    "Date": 1022630400,\n    "Winner": 0.0,\n    "Number_bids": 5,\n    "CV": 0.0664,\n    "SPD": 0.1978,\n    "DIFFP": 0.0853,\n    "RD": 1.3426,\n    "KURT": 0.7839,\n    "SKEW": -0.6518,\n    "KSTEST": 0.231\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 162669.15,\n    "Consortium": 0.0,\n    "Tender": 208,\n    "Date": 1022630400,\n    "Winner": 0.0,\n    "Number_bids": 5,\n    "CV": 0.0664,\n    "SPD": 0.1978,\n    "DIFFP": 0.0853,\n    "RD": 1.3426,\n    "KURT": 0.7839,\n    "SKEW": -0.6518,\n    "KSTEST": 0.231\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 144853.25,\n    "Consortium": 0.0,\n    "Tender": 208,\n    "Date": 1022630400,\n    "Winner": 1.0,\n    "Number_bids": 5,\n    "CV": 0.0664,\n    "SPD": 0.1978,\n    "DIFFP": 0.0853,\n    "RD": 1.3426,\n    "KURT": 0.7839,\n    "SKEW": -0.6518,\n    "KSTEST": 0.231\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 165690.75,\n    "Consortium": 0.0,\n    "Tender": 208,\n    "Date": 1022630400,\n    "Winner": 0.0,\n    "Number_bids": 5,\n    "CV": 0.0664,\n    "SPD": 0.1978,\n    "DIFFP": 0.0853,\n    "RD": 1.3426,\n    "KURT": 0.7839,\n    "SKEW": -0.6518,\n    "KSTEST": 0.231\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 173508.55,\n    "Consortium": 0.0,\n    "Tender": 208,\n    "Date": 1022630400,\n    "Winner": 0.0,\n    "Number_bids": 5,\n    "CV": 0.0664,\n    "SPD": 0.1978,\n    "DIFFP": 0.0853,\n    "RD": 1.3426,\n    "KURT": 0.7839,\n    "SKEW": -0.6518,\n    "KSTEST": 0.231\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1873976.65,\n    "Consortium": 0.0,\n    "Tender": 209,\n    "Date": 1024617600,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0238,\n    "SPD": 0.0769,\n    "DIFFP": 0.0453,\n    "RD": 1.8847,\n    "KURT": 3.0635,\n    "SKEW": -1.4445,\n    "KSTEST": 0.4466\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1840155.85,\n    "Consortium": 0.0,\n    "Tender": 209,\n    "Date": 1024617600,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0238,\n    "SPD": 0.0769,\n    "DIFFP": 0.0453,\n    "RD": 1.8847,\n    "KURT": 3.0635,\n    "SKEW": -1.4445,\n    "KSTEST": 0.4466\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1837727.3,\n    "Consortium": 0.0,\n    "Tender": 209,\n    "Date": 1024617600,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0238,\n    "SPD": 0.0769,\n    "DIFFP": 0.0453,\n    "RD": 1.8847,\n    "KURT": 3.0635,\n    "SKEW": -1.4445,\n    "KSTEST": 0.4466\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1827859.3,\n    "Consortium": 0.0,\n    "Tender": 209,\n    "Date": 1024617600,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0238,\n    "SPD": 0.0769,\n    "DIFFP": 0.0453,\n    "RD": 1.8847,\n    "KURT": 3.0635,\n    "SKEW": -1.4445,\n    "KSTEST": 0.4466\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1748571.0,\n    "Consortium": 0.0,\n    "Tender": 209,\n    "Date": 1024617600,\n    "Winner": 1.0,\n    "Number_bids": 7,\n    "CV": 0.0238,\n    "SPD": 0.0769,\n    "DIFFP": 0.0453,\n    "RD": 1.8847,\n    "KURT": 3.0635,\n    "SKEW": -1.4445,\n    "KSTEST": 0.4466\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1841585.85,\n    "Consortium": 0.0,\n    "Tender": 209,\n    "Date": 1024617600,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0238,\n    "SPD": 0.0769,\n    "DIFFP": 0.0453,\n    "RD": 1.8847,\n    "KURT": 3.0635,\n    "SKEW": -1.4445,\n    "KSTEST": 0.4466\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1883089.3,\n    "Consortium": 0.0,\n    "Tender": 209,\n    "Date": 1024617600,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0238,\n    "SPD": 0.0769,\n    "DIFFP": 0.0453,\n    "RD": 1.8847,\n    "KURT": 3.0635,\n    "SKEW": -1.4445,\n    "KSTEST": 0.4466\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1649255.7,\n    "Consortium": 1.0,\n    "Tender": 216,\n    "Date": 1032480000,\n    "Winner": 1.0,\n    "Number_bids": 7,\n    "CV": 0.0292,\n    "SPD": 0.0787,\n    "DIFFP": 0.0506,\n    "RD": 1.7834,\n    "KURT": -0.8729,\n    "SKEW": -0.7888,\n    "KSTEST": 0.3579\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1732785.0,\n    "Consortium": 2.0,\n    "Tender": 216,\n    "Date": 1032480000,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0292,\n    "SPD": 0.0787,\n    "DIFFP": 0.0506,\n    "RD": 1.7834,\n    "KURT": -0.8729,\n    "SKEW": -0.7888,\n    "KSTEST": 0.3579\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1744523.1,\n    "Consortium": 0.0,\n    "Tender": 216,\n    "Date": 1032480000,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0292,\n    "SPD": 0.0787,\n    "DIFFP": 0.0506,\n    "RD": 1.7834,\n    "KURT": -0.8729,\n    "SKEW": -0.7888,\n    "KSTEST": 0.3579\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1732785.0,\n    "Consortium": 2.0,\n    "Tender": 216,\n    "Date": 1032480000,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0292,\n    "SPD": 0.0787,\n    "DIFFP": 0.0506,\n    "RD": 1.7834,\n    "KURT": -0.8729,\n    "SKEW": -0.7888,\n    "KSTEST": 0.3579\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1779031.5,\n    "Consortium": 0.0,\n    "Tender": 216,\n    "Date": 1032480000,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0292,\n    "SPD": 0.0787,\n    "DIFFP": 0.0506,\n    "RD": 1.7834,\n    "KURT": -0.8729,\n    "SKEW": -0.7888,\n    "KSTEST": 0.3579\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1746907.0,\n    "Consortium": 0.0,\n    "Tender": 216,\n    "Date": 1032480000,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0292,\n    "SPD": 0.0787,\n    "DIFFP": 0.0506,\n    "RD": 1.7834,\n    "KURT": -0.8729,\n    "SKEW": -0.7888,\n    "KSTEST": 0.3579\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1649255.7,\n    "Consortium": 1.0,\n    "Tender": 216,\n    "Date": 1032480000,\n    "Winner": 1.0,\n    "Number_bids": 7,\n    "CV": 0.0292,\n    "SPD": 0.0787,\n    "DIFFP": 0.0506,\n    "RD": 1.7834,\n    "KURT": -0.8729,\n    "SKEW": -0.7888,\n    "KSTEST": 0.3579\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1457749.1,\n    "Consortium": 0.0,\n    "Tender": 232,\n    "Date": 1054857600,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0331,\n    "SPD": 0.1321,\n    "DIFFP": 0.0528,\n    "RD": 1.9142,\n    "KURT": 2.1202,\n    "SKEW": -0.0784,\n    "KSTEST": 0.2887\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1328634.05,\n    "Consortium": 0.0,\n    "Tender": 232,\n    "Date": 1054857600,\n    "Winner": 1.0,\n    "Number_bids": 9,\n    "CV": 0.0331,\n    "SPD": 0.1321,\n    "DIFFP": 0.0528,\n    "RD": 1.9142,\n    "KURT": 2.1202,\n    "SKEW": -0.0784,\n    "KSTEST": 0.2887\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1398800.0,\n    "Consortium": 0.0,\n    "Tender": 232,\n    "Date": 1054857600,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0331,\n    "SPD": 0.1321,\n    "DIFFP": 0.0528,\n    "RD": 1.9142,\n    "KURT": 2.1202,\n    "SKEW": -0.0784,\n    "KSTEST": 0.2887\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1413993.1,\n    "Consortium": 0.0,\n    "Tender": 232,\n    "Date": 1054857600,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0331,\n    "SPD": 0.1321,\n    "DIFFP": 0.0528,\n    "RD": 1.9142,\n    "KURT": 2.1202,\n    "SKEW": -0.0784,\n    "KSTEST": 0.2887\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1422741.0,\n    "Consortium": 0.0,\n    "Tender": 232,\n    "Date": 1054857600,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0331,\n    "SPD": 0.1321,\n    "DIFFP": 0.0528,\n    "RD": 1.9142,\n    "KURT": 2.1202,\n    "SKEW": -0.0784,\n    "KSTEST": 0.2887\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1417274.9,\n    "Consortium": 0.0,\n    "Tender": 232,\n    "Date": 1054857600,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0331,\n    "SPD": 0.1321,\n    "DIFFP": 0.0528,\n    "RD": 1.9142,\n    "KURT": 2.1202,\n    "SKEW": -0.0784,\n    "KSTEST": 0.2887\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1402221.7,\n    "Consortium": 0.0,\n    "Tender": 232,\n    "Date": 1054857600,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0331,\n    "SPD": 0.1321,\n    "DIFFP": 0.0528,\n    "RD": 1.9142,\n    "KURT": 2.1202,\n    "SKEW": -0.0784,\n    "KSTEST": 0.2887\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1421218.45,\n    "Consortium": 0.0,\n    "Tender": 232,\n    "Date": 1054857600,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0331,\n    "SPD": 0.1321,\n    "DIFFP": 0.0528,\n    "RD": 1.9142,\n    "KURT": 2.1202,\n    "SKEW": -0.0784,\n    "KSTEST": 0.2887\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1504151.15,\n    "Consortium": 0.0,\n    "Tender": 232,\n    "Date": 1054857600,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0331,\n    "SPD": 0.1321,\n    "DIFFP": 0.0528,\n    "RD": 1.9142,\n    "KURT": 2.1202,\n    "SKEW": -0.0784,\n    "KSTEST": 0.2887\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3674927.35,\n    "Consortium": 2.0,\n    "Tender": 237,\n    "Date": 1071532800,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.025,\n    "SPD": 0.0607,\n    "DIFFP": 0.0351,\n    "RD": 1.8257,\n    "KURT": -1.6779,\n    "SKEW": 0.0021,\n    "KSTEST": 0.375\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3674927.35,\n    "Consortium": 2.0,\n    "Tender": 237,\n    "Date": 1071532800,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.025,\n    "SPD": 0.0607,\n    "DIFFP": 0.0351,\n    "RD": 1.8257,\n    "KURT": -1.6779,\n    "SKEW": 0.0021,\n    "KSTEST": 0.375\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3550165.15,\n    "Consortium": 1.0,\n    "Tender": 237,\n    "Date": 1071532800,\n    "Winner": 1.0,\n    "Number_bids": 8,\n    "CV": 0.025,\n    "SPD": 0.0607,\n    "DIFFP": 0.0351,\n    "RD": 1.8257,\n    "KURT": -1.6779,\n    "SKEW": 0.0021,\n    "KSTEST": 0.375\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3550165.15,\n    "Consortium": 1.0,\n    "Tender": 237,\n    "Date": 1071532800,\n    "Winner": 1.0,\n    "Number_bids": 8,\n    "CV": 0.025,\n    "SPD": 0.0607,\n    "DIFFP": 0.0351,\n    "RD": 1.8257,\n    "KURT": -1.6779,\n    "SKEW": 0.0021,\n    "KSTEST": 0.375\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3765585.75,\n    "Consortium": 3.0,\n    "Tender": 237,\n    "Date": 1071532800,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.025,\n    "SPD": 0.0607,\n    "DIFFP": 0.0351,\n    "RD": 1.8257,\n    "KURT": -1.6779,\n    "SKEW": 0.0021,\n    "KSTEST": 0.375\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3550165.15,\n    "Consortium": 1.0,\n    "Tender": 237,\n    "Date": 1071532800,\n    "Winner": 1.0,\n    "Number_bids": 8,\n    "CV": 0.025,\n    "SPD": 0.0607,\n    "DIFFP": 0.0351,\n    "RD": 1.8257,\n    "KURT": -1.6779,\n    "SKEW": 0.0021,\n    "KSTEST": 0.375\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3674927.35,\n    "Consortium": 2.0,\n    "Tender": 237,\n    "Date": 1071532800,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.025,\n    "SPD": 0.0607,\n    "DIFFP": 0.0351,\n    "RD": 1.8257,\n    "KURT": -1.6779,\n    "SKEW": 0.0021,\n    "KSTEST": 0.375\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3765585.75,\n    "Consortium": 3.0,\n    "Tender": 237,\n    "Date": 1071532800,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.025,\n    "SPD": 0.0607,\n    "DIFFP": 0.0351,\n    "RD": 1.8257,\n    "KURT": -1.6779,\n    "SKEW": 0.0021,\n    "KSTEST": 0.375\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3820120.65,\n    "Consortium": 2.0,\n    "Tender": 240,\n    "Date": 1071532800,\n    "Winner": 0.0,\n    "Number_bids": 5,\n    "CV": 0.033,\n    "SPD": 0.0625,\n    "DIFFP": 0.0625,\n    "RD": 0.0,\n    "KURT": -3.3333,\n    "SKEW": -0.6086,\n    "KSTEST": 0.6\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3820120.65,\n    "Consortium": 2.0,\n    "Tender": 240,\n    "Date": 1071532800,\n    "Winner": 0.0,\n    "Number_bids": 5,\n    "CV": 0.033,\n    "SPD": 0.0625,\n    "DIFFP": 0.0625,\n    "RD": 0.0,\n    "KURT": -3.3333,\n    "SKEW": -0.6086,\n    "KSTEST": 0.6\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3820120.65,\n    "Consortium": 2.0,\n    "Tender": 240,\n    "Date": 1071532800,\n    "Winner": 0.0,\n    "Number_bids": 5,\n    "CV": 0.033,\n    "SPD": 0.0625,\n    "DIFFP": 0.0625,\n    "RD": 0.0,\n    "KURT": -3.3333,\n    "SKEW": -0.6086,\n    "KSTEST": 0.6\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3595550.85,\n    "Consortium": 1.0,\n    "Tender": 240,\n    "Date": 1071532800,\n    "Winner": 1.0,\n    "Number_bids": 5,\n    "CV": 0.033,\n    "SPD": 0.0625,\n    "DIFFP": 0.0625,\n    "RD": 0.0,\n    "KURT": -3.3333,\n    "SKEW": -0.6086,\n    "KSTEST": 0.6\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 3595550.85,\n    "Consortium": 1.0,\n    "Tender": 240,\n    "Date": 1071532800,\n    "Winner": 1.0,\n    "Number_bids": 5,\n    "CV": 0.033,\n    "SPD": 0.0625,\n    "DIFFP": 0.0625,\n    "RD": 0.0,\n    "KURT": -3.3333,\n    "SKEW": -0.6086,\n    "KSTEST": 0.6\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 285407.05,\n    "Consortium": 0.0,\n    "Tender": 251,\n    "Date": 1078099200,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0371,\n    "SPD": 0.1213,\n    "DIFFP": 0.055,\n    "RD": 1.7178,\n    "KURT": 1.8416,\n    "SKEW": -0.5198,\n    "KSTEST": 0.2866\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 254521.5,\n    "Consortium": 0.0,\n    "Tender": 251,\n    "Date": 1078099200,\n    "Winner": 1.0,\n    "Number_bids": 6,\n    "CV": 0.0371,\n    "SPD": 0.1213,\n    "DIFFP": 0.055,\n    "RD": 1.7178,\n    "KURT": 1.8416,\n    "SKEW": -0.5198,\n    "KSTEST": 0.2866\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 275382.95,\n    "Consortium": 0.0,\n    "Tender": 251,\n    "Date": 1078099200,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0371,\n    "SPD": 0.1213,\n    "DIFFP": 0.055,\n    "RD": 1.7178,\n    "KURT": 1.8416,\n    "SKEW": -0.5198,\n    "KSTEST": 0.2866\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 272609.3,\n    "Consortium": 0.0,\n    "Tender": 251,\n    "Date": 1078099200,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0371,\n    "SPD": 0.1213,\n    "DIFFP": 0.055,\n    "RD": 1.7178,\n    "KURT": 1.8416,\n    "SKEW": -0.5198,\n    "KSTEST": 0.2866\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 270964.75,\n    "Consortium": 0.0,\n    "Tender": 251,\n    "Date": 1078099200,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0371,\n    "SPD": 0.1213,\n    "DIFFP": 0.055,\n    "RD": 1.7178,\n    "KURT": 1.8416,\n    "SKEW": -0.5198,\n    "KSTEST": 0.2866\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 268521.65,\n    "Consortium": 0.0,\n    "Tender": 251,\n    "Date": 1078099200,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0371,\n    "SPD": 0.1213,\n    "DIFFP": 0.055,\n    "RD": 1.7178,\n    "KURT": 1.8416,\n    "SKEW": -0.5198,\n    "KSTEST": 0.2866\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 180542.05,\n    "Consortium": 0.0,\n    "Tender": 258,\n    "Date": 1078099200,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0338,\n    "SPD": 0.1054,\n    "DIFFP": 0.0605,\n    "RD": 1.6691,\n    "KURT": 2.4774,\n    "SKEW": -1.4457,\n    "KSTEST": 0.4309\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 181803.65,\n    "Consortium": 0.0,\n    "Tender": 258,\n    "Date": 1078099200,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0338,\n    "SPD": 0.1054,\n    "DIFFP": 0.0605,\n    "RD": 1.6691,\n    "KURT": 2.4774,\n    "SKEW": -1.4457,\n    "KSTEST": 0.4309\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 182308.85,\n    "Consortium": 0.0,\n    "Tender": 258,\n    "Date": 1078099200,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0338,\n    "SPD": 0.1054,\n    "DIFFP": 0.0605,\n    "RD": 1.6691,\n    "KURT": 2.4774,\n    "SKEW": -1.4457,\n    "KSTEST": 0.4309\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 176571.6,\n    "Consortium": 0.0,\n    "Tender": 258,\n    "Date": 1078099200,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0338,\n    "SPD": 0.1054,\n    "DIFFP": 0.0605,\n    "RD": 1.6691,\n    "KURT": 2.4774,\n    "SKEW": -1.4457,\n    "KSTEST": 0.4309\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 164923.9,\n    "Consortium": 0.0,\n    "Tender": 258,\n    "Date": 1078099200,\n    "Winner": 1.0,\n    "Number_bids": 7,\n    "CV": 0.0338,\n    "SPD": 0.1054,\n    "DIFFP": 0.0605,\n    "RD": 1.6691,\n    "KURT": 2.4774,\n    "SKEW": -1.4457,\n    "KSTEST": 0.4309\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 176388.7,\n    "Consortium": 0.0,\n    "Tender": 258,\n    "Date": 1078099200,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0338,\n    "SPD": 0.1054,\n    "DIFFP": 0.0605,\n    "RD": 1.6691,\n    "KURT": 2.4774,\n    "SKEW": -1.4457,\n    "KSTEST": 0.4309\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 174898.4,\n    "Consortium": 0.0,\n    "Tender": 258,\n    "Date": 1078099200,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0338,\n    "SPD": 0.1054,\n    "DIFFP": 0.0605,\n    "RD": 1.6691,\n    "KURT": 2.4774,\n    "SKEW": -1.4457,\n    "KSTEST": 0.4309\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1421312.6,\n    "Consortium": 1.0,\n    "Tender": 261,\n    "Date": 1080864000,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0368,\n    "SPD": 0.1159,\n    "DIFFP": 0.0533,\n    "RD": 1.3744,\n    "KURT": 1.6185,\n    "SKEW": -1.268,\n    "KSTEST": 0.3776\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1390200.3,\n    "Consortium": 0.0,\n    "Tender": 261,\n    "Date": 1080864000,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0368,\n    "SPD": 0.1159,\n    "DIFFP": 0.0533,\n    "RD": 1.3744,\n    "KURT": 1.6185,\n    "SKEW": -1.268,\n    "KSTEST": 0.3776\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1458153.8,\n    "Consortium": 0.0,\n    "Tender": 261,\n    "Date": 1080864000,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0368,\n    "SPD": 0.1159,\n    "DIFFP": 0.0533,\n    "RD": 1.3744,\n    "KURT": 1.6185,\n    "SKEW": -1.268,\n    "KSTEST": 0.3776\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1319877.55,\n    "Consortium": 0.0,\n    "Tender": 261,\n    "Date": 1080864000,\n    "Winner": 1.0,\n    "Number_bids": 7,\n    "CV": 0.0368,\n    "SPD": 0.1159,\n    "DIFFP": 0.0533,\n    "RD": 1.3744,\n    "KURT": 1.6185,\n    "SKEW": -1.268,\n    "KSTEST": 0.3776\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1454783.2,\n    "Consortium": 0.0,\n    "Tender": 261,\n    "Date": 1080864000,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0368,\n    "SPD": 0.1159,\n    "DIFFP": 0.0533,\n    "RD": 1.3744,\n    "KURT": 1.6185,\n    "SKEW": -1.268,\n    "KSTEST": 0.3776\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1421312.6,\n    "Consortium": 1.0,\n    "Tender": 261,\n    "Date": 1080864000,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0368,\n    "SPD": 0.1159,\n    "DIFFP": 0.0533,\n    "RD": 1.3744,\n    "KURT": 1.6185,\n    "SKEW": -1.268,\n    "KSTEST": 0.3776\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1472798.65,\n    "Consortium": 0.0,\n    "Tender": 261,\n    "Date": 1080864000,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0368,\n    "SPD": 0.1159,\n    "DIFFP": 0.0533,\n    "RD": 1.3744,\n    "KURT": 1.6185,\n    "SKEW": -1.268,\n    "KSTEST": 0.3776\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 94797.1,\n    "Consortium": 0.0,\n    "Tender": 282,\n    "Date": 1093219200,\n    "Winner": 1.0,\n    "Number_bids": 5,\n    "CV": 0.0464,\n    "SPD": 0.1218,\n    "DIFFP": 0.0716,\n    "RD": 1.3807,\n    "KURT": 1.7572,\n    "SKEW": -1.3838,\n    "KSTEST": 0.3926\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 106262.55,\n    "Consortium": 0.0,\n    "Tender": 282,\n    "Date": 1093219200,\n    "Winner": 0.0,\n    "Number_bids": 5,\n    "CV": 0.0464,\n    "SPD": 0.1218,\n    "DIFFP": 0.0716,\n    "RD": 1.3807,\n    "KURT": 1.7572,\n    "SKEW": -1.3838,\n    "KSTEST": 0.3926\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 101588.4,\n    "Consortium": 0.0,\n    "Tender": 282,\n    "Date": 1093219200,\n    "Winner": 0.0,\n    "Number_bids": 5,\n    "CV": 0.0464,\n    "SPD": 0.1218,\n    "DIFFP": 0.0716,\n    "RD": 1.3807,\n    "KURT": 1.7572,\n    "SKEW": -1.3838,\n    "KSTEST": 0.3926\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 103735.0,\n    "Consortium": 0.0,\n    "Tender": 282,\n    "Date": 1093219200,\n    "Winner": 0.0,\n    "Number_bids": 5,\n    "CV": 0.0464,\n    "SPD": 0.1218,\n    "DIFFP": 0.0716,\n    "RD": 1.3807,\n    "KURT": 1.7572,\n    "SKEW": -1.3838,\n    "KSTEST": 0.3926\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 106347.55,\n    "Consortium": 0.0,\n    "Tender": 282,\n    "Date": 1093219200,\n    "Winner": 0.0,\n    "Number_bids": 5,\n    "CV": 0.0464,\n    "SPD": 0.1218,\n    "DIFFP": 0.0716,\n    "RD": 1.3807,\n    "KURT": 1.7572,\n    "SKEW": -1.3838,\n    "KSTEST": 0.3926\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1847818.05,\n    "Consortium": 1.0,\n    "Tender": 284,\n    "Date": 1097107200,\n    "Winner": 1.0,\n    "Number_bids": 4,\n    "CV": 0.0452,\n    "SPD": 0.0909,\n    "DIFFP": 0.069,\n    "RD": 1.7321,\n    "KURT": -4.9433,\n    "SKEW": 0.1847,\n    "KSTEST": 0.5\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2015746.1,\n    "Consortium": 0.0,\n    "Tender": 284,\n    "Date": 1097107200,\n    "Winner": 0.0,\n    "Number_bids": 4,\n    "CV": 0.0452,\n    "SPD": 0.0909,\n    "DIFFP": 0.069,\n    "RD": 1.7321,\n    "KURT": -4.9433,\n    "SKEW": 0.1847,\n    "KSTEST": 0.5\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1847818.05,\n    "Consortium": 1.0,\n    "Tender": 284,\n    "Date": 1097107200,\n    "Winner": 1.0,\n    "Number_bids": 4,\n    "CV": 0.0452,\n    "SPD": 0.0909,\n    "DIFFP": 0.069,\n    "RD": 1.7321,\n    "KURT": -4.9433,\n    "SKEW": 0.1847,\n    "KSTEST": 0.5\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1975264.85,\n    "Consortium": 0.0,\n    "Tender": 284,\n    "Date": 1097107200,\n    "Winner": 0.0,\n    "Number_bids": 4,\n    "CV": 0.0452,\n    "SPD": 0.0909,\n    "DIFFP": 0.069,\n    "RD": 1.7321,\n    "KURT": -4.9433,\n    "SKEW": 0.1847,\n    "KSTEST": 0.5\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 492190.4,\n    "Consortium": 0.0,\n    "Tender": 290,\n    "Date": 1109635200,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0265,\n    "SPD": 0.0832,\n    "DIFFP": 0.0379,\n    "RD": 1.448,\n    "KURT": 0.8881,\n    "SKEW": -0.9105,\n    "KSTEST": 0.3134\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 477491.15,\n    "Consortium": 0.0,\n    "Tender": 290,\n    "Date": 1109635200,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0265,\n    "SPD": 0.0832,\n    "DIFFP": 0.0379,\n    "RD": 1.448,\n    "KURT": 0.8881,\n    "SKEW": -0.9105,\n    "KSTEST": 0.3134\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 475953.55,\n    "Consortium": 0.0,\n    "Tender": 290,\n    "Date": 1109635200,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0265,\n    "SPD": 0.0832,\n    "DIFFP": 0.0379,\n    "RD": 1.448,\n    "KURT": 0.8881,\n    "SKEW": -0.9105,\n    "KSTEST": 0.3134\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 496688.6,\n    "Consortium": 0.0,\n    "Tender": 290,\n    "Date": 1109635200,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0265,\n    "SPD": 0.0832,\n    "DIFFP": 0.0379,\n    "RD": 1.448,\n    "KURT": 0.8881,\n    "SKEW": -0.9105,\n    "KSTEST": 0.3134\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 458556.75,\n    "Consortium": 0.0,\n    "Tender": 290,\n    "Date": 1109635200,\n    "Winner": 1.0,\n    "Number_bids": 7,\n    "CV": 0.0265,\n    "SPD": 0.0832,\n    "DIFFP": 0.0379,\n    "RD": 1.448,\n    "KURT": 0.8881,\n    "SKEW": -0.9105,\n    "KSTEST": 0.3134\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 482790.45,\n    "Consortium": 0.0,\n    "Tender": 290,\n    "Date": 1109635200,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0265,\n    "SPD": 0.0832,\n    "DIFFP": 0.0379,\n    "RD": 1.448,\n    "KURT": 0.8881,\n    "SKEW": -0.9105,\n    "KSTEST": 0.3134\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 489234.6,\n    "Consortium": 0.0,\n    "Tender": 290,\n    "Date": 1109635200,\n    "Winner": 0.0,\n    "Number_bids": 7,\n    "CV": 0.0265,\n    "SPD": 0.0832,\n    "DIFFP": 0.0379,\n    "RD": 1.448,\n    "KURT": 0.8881,\n    "SKEW": -0.9105,\n    "KSTEST": 0.3134\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2119681.25,\n    "Consortium": 1.0,\n    "Tender": 294,\n    "Date": 1109894400,\n    "Winner": 1.0,\n    "Number_bids": 6,\n    "CV": 0.0132,\n    "SPD": 0.0259,\n    "DIFFP": 0.0259,\n    "RD": 1.4443,\n    "KURT": -1.875,\n    "SKEW": -0.9682,\n    "KSTEST": 0.6667\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2174639.05,\n    "Consortium": 2.0,\n    "Tender": 294,\n    "Date": 1109894400,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0132,\n    "SPD": 0.0259,\n    "DIFFP": 0.0259,\n    "RD": 1.4443,\n    "KURT": -1.875,\n    "SKEW": -0.9682,\n    "KSTEST": 0.6667\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2174639.05,\n    "Consortium": 2.0,\n    "Tender": 294,\n    "Date": 1109894400,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0132,\n    "SPD": 0.0259,\n    "DIFFP": 0.0259,\n    "RD": 1.4443,\n    "KURT": -1.875,\n    "SKEW": -0.9682,\n    "KSTEST": 0.6667\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2174639.05,\n    "Consortium": 2.0,\n    "Tender": 294,\n    "Date": 1109894400,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0132,\n    "SPD": 0.0259,\n    "DIFFP": 0.0259,\n    "RD": 1.4443,\n    "KURT": -1.875,\n    "SKEW": -0.9682,\n    "KSTEST": 0.6667\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2174639.05,\n    "Consortium": 2.0,\n    "Tender": 294,\n    "Date": 1109894400,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0132,\n    "SPD": 0.0259,\n    "DIFFP": 0.0259,\n    "RD": 1.4443,\n    "KURT": -1.875,\n    "SKEW": -0.9682,\n    "KSTEST": 0.6667\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2119681.25,\n    "Consortium": 1.0,\n    "Tender": 294,\n    "Date": 1109894400,\n    "Winner": 1.0,\n    "Number_bids": 6,\n    "CV": 0.0132,\n    "SPD": 0.0259,\n    "DIFFP": 0.0259,\n    "RD": 1.4443,\n    "KURT": -1.875,\n    "SKEW": -0.9682,\n    "KSTEST": 0.6667\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 310078.35,\n    "Consortium": 0.0,\n    "Tender": 296,\n    "Date": 1113955200,\n    "Winner": 1.0,\n    "Number_bids": 12,\n    "CV": 0.1303,\n    "SPD": 0.4982,\n    "DIFFP": 0.0901,\n    "RD": 1.3243,\n    "KURT": -0.8464,\n    "SKEW": 0.6168,\n    "KSTEST": 0.2307\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 364549.75,\n    "Consortium": 0.0,\n    "Tender": 296,\n    "Date": 1113955200,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.1303,\n    "SPD": 0.4982,\n    "DIFFP": 0.0901,\n    "RD": 1.3243,\n    "KURT": -0.8464,\n    "SKEW": 0.6168,\n    "KSTEST": 0.2307\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 382814.75,\n    "Consortium": 0.0,\n    "Tender": 296,\n    "Date": 1113955200,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.1303,\n    "SPD": 0.4982,\n    "DIFFP": 0.0901,\n    "RD": 1.3243,\n    "KURT": -0.8464,\n    "SKEW": 0.6168,\n    "KSTEST": 0.2307\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 464554.4,\n    "Consortium": 0.0,\n    "Tender": 296,\n    "Date": 1113955200,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.1303,\n    "SPD": 0.4982,\n    "DIFFP": 0.0901,\n    "RD": 1.3243,\n    "KURT": -0.8464,\n    "SKEW": 0.6168,\n    "KSTEST": 0.2307\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 345839.3,\n    "Consortium": 0.0,\n    "Tender": 296,\n    "Date": 1113955200,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.1303,\n    "SPD": 0.4982,\n    "DIFFP": 0.0901,\n    "RD": 1.3243,\n    "KURT": -0.8464,\n    "SKEW": 0.6168,\n    "KSTEST": 0.2307\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 445698.55,\n    "Consortium": 1.0,\n    "Tender": 296,\n    "Date": 1113955200,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.1303,\n    "SPD": 0.4982,\n    "DIFFP": 0.0901,\n    "RD": 1.3243,\n    "KURT": -0.8464,\n    "SKEW": 0.6168,\n    "KSTEST": 0.2307\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 402397.1,\n    "Consortium": 0.0,\n    "Tender": 296,\n    "Date": 1113955200,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.1303,\n    "SPD": 0.4982,\n    "DIFFP": 0.0901,\n    "RD": 1.3243,\n    "KURT": -0.8464,\n    "SKEW": 0.6168,\n    "KSTEST": 0.2307\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 344364.1,\n    "Consortium": 0.0,\n    "Tender": 296,\n    "Date": 1113955200,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.1303,\n    "SPD": 0.4982,\n    "DIFFP": 0.0901,\n    "RD": 1.3243,\n    "KURT": -0.8464,\n    "SKEW": 0.6168,\n    "KSTEST": 0.2307\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 338022.15,\n    "Consortium": 0.0,\n    "Tender": 296,\n    "Date": 1113955200,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.1303,\n    "SPD": 0.4982,\n    "DIFFP": 0.0901,\n    "RD": 1.3243,\n    "KURT": -0.8464,\n    "SKEW": 0.6168,\n    "KSTEST": 0.2307\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 350991.2,\n    "Consortium": 0.0,\n    "Tender": 296,\n    "Date": 1113955200,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.1303,\n    "SPD": 0.4982,\n    "DIFFP": 0.0901,\n    "RD": 1.3243,\n    "KURT": -0.8464,\n    "SKEW": 0.6168,\n    "KSTEST": 0.2307\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 359319.45,\n    "Consortium": 0.0,\n    "Tender": 296,\n    "Date": 1113955200,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.1303,\n    "SPD": 0.4982,\n    "DIFFP": 0.0901,\n    "RD": 1.3243,\n    "KURT": -0.8464,\n    "SKEW": 0.6168,\n    "KSTEST": 0.2307\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 445698.55,\n    "Consortium": 1.0,\n    "Tender": 296,\n    "Date": 1113955200,\n    "Winner": 0.0,\n    "Number_bids": 12,\n    "CV": 0.1303,\n    "SPD": 0.4982,\n    "DIFFP": 0.0901,\n    "RD": 1.3243,\n    "KURT": -0.8464,\n    "SKEW": 0.6168,\n    "KSTEST": 0.2307\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 259824.4,\n    "Consortium": 0.0,\n    "Tender": 297,\n    "Date": 1114128000,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.1087,\n    "SPD": 0.3786,\n    "DIFFP": 0.0352,\n    "RD": 0.3375,\n    "KURT": 0.1319,\n    "SKEW": 0.8766,\n    "KSTEST": 0.3473\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 231910.3,\n    "Consortium": 0.0,\n    "Tender": 297,\n    "Date": 1114128000,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.1087,\n    "SPD": 0.3786,\n    "DIFFP": 0.0352,\n    "RD": 0.3375,\n    "KURT": 0.1319,\n    "SKEW": 0.8766,\n    "KSTEST": 0.3473\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 223417.4,\n    "Consortium": 0.0,\n    "Tender": 297,\n    "Date": 1114128000,\n    "Winner": 1.0,\n    "Number_bids": 9,\n    "CV": 0.1087,\n    "SPD": 0.3786,\n    "DIFFP": 0.0352,\n    "RD": 0.3375,\n    "KURT": 0.1319,\n    "SKEW": 0.8766,\n    "KSTEST": 0.3473\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 289333.7,\n    "Consortium": 0.0,\n    "Tender": 297,\n    "Date": 1114128000,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.1087,\n    "SPD": 0.3786,\n    "DIFFP": 0.0352,\n    "RD": 0.3375,\n    "KURT": 0.1319,\n    "SKEW": 0.8766,\n    "KSTEST": 0.3473\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 307999.1,\n    "Consortium": 0.0,\n    "Tender": 297,\n    "Date": 1114128000,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.1087,\n    "SPD": 0.3786,\n    "DIFFP": 0.0352,\n    "RD": 0.3375,\n    "KURT": 0.1319,\n    "SKEW": 0.8766,\n    "KSTEST": 0.3473\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 231286.2,\n    "Consortium": 0.0,\n    "Tender": 297,\n    "Date": 1114128000,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.1087,\n    "SPD": 0.3786,\n    "DIFFP": 0.0352,\n    "RD": 0.3375,\n    "KURT": 0.1319,\n    "SKEW": 0.8766,\n    "KSTEST": 0.3473\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 246345.9,\n    "Consortium": 0.0,\n    "Tender": 297,\n    "Date": 1114128000,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.1087,\n    "SPD": 0.3786,\n    "DIFFP": 0.0352,\n    "RD": 0.3375,\n    "KURT": 0.1319,\n    "SKEW": 0.8766,\n    "KSTEST": 0.3473\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 258100.1,\n    "Consortium": 0.0,\n    "Tender": 297,\n    "Date": 1114128000,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.1087,\n    "SPD": 0.3786,\n    "DIFFP": 0.0352,\n    "RD": 0.3375,\n    "KURT": 0.1319,\n    "SKEW": 0.8766,\n    "KSTEST": 0.3473\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 253789.65,\n    "Consortium": 0.0,\n    "Tender": 297,\n    "Date": 1114128000,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.1087,\n    "SPD": 0.3786,\n    "DIFFP": 0.0352,\n    "RD": 0.3375,\n    "KURT": 0.1319,\n    "SKEW": 0.8766,\n    "KSTEST": 0.3473\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 698958.85,\n    "Consortium": 0.0,\n    "Tender": 303,\n    "Date": 1116979200,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.0533,\n    "SPD": 0.1685,\n    "DIFFP": 0.0447,\n    "RD": 1.1484,\n    "KURT": -0.2973,\n    "SKEW": -1.0608,\n    "KSTEST": 0.4005\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 712102.2,\n    "Consortium": 0.0,\n    "Tender": 303,\n    "Date": 1116979200,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.0533,\n    "SPD": 0.1685,\n    "DIFFP": 0.0447,\n    "RD": 1.1484,\n    "KURT": -0.2973,\n    "SKEW": -1.0608,\n    "KSTEST": 0.4005\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 609421.65,\n    "Consortium": 1.0,\n    "Tender": 303,\n    "Date": 1116979200,\n    "Winner": 1.0,\n    "Number_bids": 11,\n    "CV": 0.0533,\n    "SPD": 0.1685,\n    "DIFFP": 0.0447,\n    "RD": 1.1484,\n    "KURT": -0.2973,\n    "SKEW": -1.0608,\n    "KSTEST": 0.4005\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 689936.6,\n    "Consortium": 3.0,\n    "Tender": 303,\n    "Date": 1116979200,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.0533,\n    "SPD": 0.1685,\n    "DIFFP": 0.0447,\n    "RD": 1.1484,\n    "KURT": -0.2973,\n    "SKEW": -1.0608,\n    "KSTEST": 0.4005\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 678547.1,\n    "Consortium": 2.0,\n    "Tender": 303,\n    "Date": 1116979200,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.0533,\n    "SPD": 0.1685,\n    "DIFFP": 0.0447,\n    "RD": 1.1484,\n    "KURT": -0.2973,\n    "SKEW": -1.0608,\n    "KSTEST": 0.4005\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 689936.6,\n    "Consortium": 3.0,\n    "Tender": 303,\n    "Date": 1116979200,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.0533,\n    "SPD": 0.1685,\n    "DIFFP": 0.0447,\n    "RD": 1.1484,\n    "KURT": -0.2973,\n    "SKEW": -1.0608,\n    "KSTEST": 0.4005\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 609421.65,\n    "Consortium": 1.0,\n    "Tender": 303,\n    "Date": 1116979200,\n    "Winner": 1.0,\n    "Number_bids": 11,\n    "CV": 0.0533,\n    "SPD": 0.1685,\n    "DIFFP": 0.0447,\n    "RD": 1.1484,\n    "KURT": -0.2973,\n    "SKEW": -1.0608,\n    "KSTEST": 0.4005\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 689936.6,\n    "Consortium": 3.0,\n    "Tender": 303,\n    "Date": 1116979200,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.0533,\n    "SPD": 0.1685,\n    "DIFFP": 0.0447,\n    "RD": 1.1484,\n    "KURT": -0.2973,\n    "SKEW": -1.0608,\n    "KSTEST": 0.4005\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 689936.6,\n    "Consortium": 3.0,\n    "Tender": 303,\n    "Date": 1116979200,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.0533,\n    "SPD": 0.1685,\n    "DIFFP": 0.0447,\n    "RD": 1.1484,\n    "KURT": -0.2973,\n    "SKEW": -1.0608,\n    "KSTEST": 0.4005\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 636674.6,\n    "Consortium": 0.0,\n    "Tender": 303,\n    "Date": 1116979200,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.0533,\n    "SPD": 0.1685,\n    "DIFFP": 0.0447,\n    "RD": 1.1484,\n    "KURT": -0.2973,\n    "SKEW": -1.0608,\n    "KSTEST": 0.4005\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 678547.1,\n    "Consortium": 2.0,\n    "Tender": 303,\n    "Date": 1116979200,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.0533,\n    "SPD": 0.1685,\n    "DIFFP": 0.0447,\n    "RD": 1.1484,\n    "KURT": -0.2973,\n    "SKEW": -1.0608,\n    "KSTEST": 0.4005\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 633483.15,\n    "Consortium": 0.0,\n    "Tender": 305,\n    "Date": 1117411200,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.1733,\n    "SPD": 0.6366,\n    "DIFFP": 0.1467,\n    "RD": 3.2365,\n    "KURT": -1.3013,\n    "SKEW": -0.1282,\n    "KSTEST": 0.2378\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 500160.85,\n    "Consortium": 0.0,\n    "Tender": 305,\n    "Date": 1117411200,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.1733,\n    "SPD": 0.6366,\n    "DIFFP": 0.1467,\n    "RD": 3.2365,\n    "KURT": -1.3013,\n    "SKEW": -0.1282,\n    "KSTEST": 0.2378\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 498536.6,\n    "Consortium": 0.0,\n    "Tender": 305,\n    "Date": 1117411200,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.1733,\n    "SPD": 0.6366,\n    "DIFFP": 0.1467,\n    "RD": 3.2365,\n    "KURT": -1.3013,\n    "SKEW": -0.1282,\n    "KSTEST": 0.2378\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 619826.05,\n    "Consortium": 0.0,\n    "Tender": 305,\n    "Date": 1117411200,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.1733,\n    "SPD": 0.6366,\n    "DIFFP": 0.1467,\n    "RD": 3.2365,\n    "KURT": -1.3013,\n    "SKEW": -0.1282,\n    "KSTEST": 0.2378\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 577351.45,\n    "Consortium": 0.0,\n    "Tender": 305,\n    "Date": 1117411200,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.1733,\n    "SPD": 0.6366,\n    "DIFFP": 0.1467,\n    "RD": 3.2365,\n    "KURT": -1.3013,\n    "SKEW": -0.1282,\n    "KSTEST": 0.2378\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 711508.25,\n    "Consortium": 0.0,\n    "Tender": 305,\n    "Date": 1117411200,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.1733,\n    "SPD": 0.6366,\n    "DIFFP": 0.1467,\n    "RD": 3.2365,\n    "KURT": -1.3013,\n    "SKEW": -0.1282,\n    "KSTEST": 0.2378\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 434758.35,\n    "Consortium": 0.0,\n    "Tender": 305,\n    "Date": 1117411200,\n    "Winner": 1.0,\n    "Number_bids": 8,\n    "CV": 0.1733,\n    "SPD": 0.6366,\n    "DIFFP": 0.1467,\n    "RD": 3.2365,\n    "KURT": -1.3013,\n    "SKEW": -0.1282,\n    "KSTEST": 0.2378\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 708141.96,\n    "Consortium": 0.0,\n    "Tender": 305,\n    "Date": 1117411200,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.1733,\n    "SPD": 0.6366,\n    "DIFFP": 0.1467,\n    "RD": 3.2365,\n    "KURT": -1.3013,\n    "SKEW": -0.1282,\n    "KSTEST": 0.2378\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 512263.7,\n    "Consortium": 0.0,\n    "Tender": 306,\n    "Date": 1117584000,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0536,\n    "SPD": 0.2037,\n    "DIFFP": 0.067,\n    "RD": 1.3785,\n    "KURT": 1.5623,\n    "SKEW": 0.3856,\n    "KSTEST": 0.2244\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 528291.25,\n    "Consortium": 0.0,\n    "Tender": 306,\n    "Date": 1117584000,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0536,\n    "SPD": 0.2037,\n    "DIFFP": 0.067,\n    "RD": 1.3785,\n    "KURT": 1.5623,\n    "SKEW": 0.3856,\n    "KSTEST": 0.2244\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 466469.65,\n    "Consortium": 0.0,\n    "Tender": 306,\n    "Date": 1117584000,\n    "Winner": 1.0,\n    "Number_bids": 8,\n    "CV": 0.0536,\n    "SPD": 0.2037,\n    "DIFFP": 0.067,\n    "RD": 1.3785,\n    "KURT": 1.5623,\n    "SKEW": 0.3856,\n    "KSTEST": 0.2244\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 506415.1,\n    "Consortium": 0.0,\n    "Tender": 306,\n    "Date": 1117584000,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0536,\n    "SPD": 0.2037,\n    "DIFFP": 0.067,\n    "RD": 1.3785,\n    "KURT": 1.5623,\n    "SKEW": 0.3856,\n    "KSTEST": 0.2244\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 517374.15,\n    "Consortium": 0.0,\n    "Tender": 306,\n    "Date": 1117584000,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0536,\n    "SPD": 0.2037,\n    "DIFFP": 0.067,\n    "RD": 1.3785,\n    "KURT": 1.5623,\n    "SKEW": 0.3856,\n    "KSTEST": 0.2244\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 561490.2,\n    "Consortium": 0.0,\n    "Tender": 306,\n    "Date": 1117584000,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0536,\n    "SPD": 0.2037,\n    "DIFFP": 0.067,\n    "RD": 1.3785,\n    "KURT": 1.5623,\n    "SKEW": 0.3856,\n    "KSTEST": 0.2244\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 497725.86,\n    "Consortium": 1.0,\n    "Tender": 306,\n    "Date": 1117584000,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0536,\n    "SPD": 0.2037,\n    "DIFFP": 0.067,\n    "RD": 1.3785,\n    "KURT": 1.5623,\n    "SKEW": 0.3856,\n    "KSTEST": 0.2244\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 497725.86,\n    "Consortium": 1.0,\n    "Tender": 306,\n    "Date": 1117584000,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0536,\n    "SPD": 0.2037,\n    "DIFFP": 0.067,\n    "RD": 1.3785,\n    "KURT": 1.5623,\n    "SKEW": 0.3856,\n    "KSTEST": 0.2244\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 449031.9,\n    "Consortium": 0.0,\n    "Tender": 309,\n    "Date": 1121385600,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.1136,\n    "SPD": 0.4116,\n    "DIFFP": 0.0416,\n    "RD": 2.4374,\n    "KURT": 0.1852,\n    "SKEW": 0.948,\n    "KSTEST": 0.3053\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 554787.75,\n    "Consortium": 0.0,\n    "Tender": 309,\n    "Date": 1121385600,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.1136,\n    "SPD": 0.4116,\n    "DIFFP": 0.0416,\n    "RD": 2.4374,\n    "KURT": 0.1852,\n    "SKEW": 0.948,\n    "KSTEST": 0.3053\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 411479.6,\n    "Consortium": 0.0,\n    "Tender": 309,\n    "Date": 1121385600,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.1136,\n    "SPD": 0.4116,\n    "DIFFP": 0.0416,\n    "RD": 2.4374,\n    "KURT": 0.1852,\n    "SKEW": 0.948,\n    "KSTEST": 0.3053\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 439436.25,\n    "Consortium": 0.0,\n    "Tender": 309,\n    "Date": 1121385600,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.1136,\n    "SPD": 0.4116,\n    "DIFFP": 0.0416,\n    "RD": 2.4374,\n    "KURT": 0.1852,\n    "SKEW": 0.948,\n    "KSTEST": 0.3053\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 433460.7,\n    "Consortium": 0.0,\n    "Tender": 309,\n    "Date": 1121385600,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.1136,\n    "SPD": 0.4116,\n    "DIFFP": 0.0416,\n    "RD": 2.4374,\n    "KURT": 0.1852,\n    "SKEW": 0.948,\n    "KSTEST": 0.3053\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 557669.3,\n    "Consortium": 0.0,\n    "Tender": 309,\n    "Date": 1121385600,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.1136,\n    "SPD": 0.4116,\n    "DIFFP": 0.0416,\n    "RD": 2.4374,\n    "KURT": 0.1852,\n    "SKEW": 0.948,\n    "KSTEST": 0.3053\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 395062.0,\n    "Consortium": 0.0,\n    "Tender": 309,\n    "Date": 1121385600,\n    "Winner": 1.0,\n    "Number_bids": 11,\n    "CV": 0.1136,\n    "SPD": 0.4116,\n    "DIFFP": 0.0416,\n    "RD": 2.4374,\n    "KURT": 0.1852,\n    "SKEW": 0.948,\n    "KSTEST": 0.3053\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 436364.25,\n    "Consortium": 0.0,\n    "Tender": 309,\n    "Date": 1121385600,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.1136,\n    "SPD": 0.4116,\n    "DIFFP": 0.0416,\n    "RD": 2.4374,\n    "KURT": 0.1852,\n    "SKEW": 0.948,\n    "KSTEST": 0.3053\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 463685.0,\n    "Consortium": 0.0,\n    "Tender": 309,\n    "Date": 1121385600,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.1136,\n    "SPD": 0.4116,\n    "DIFFP": 0.0416,\n    "RD": 2.4374,\n    "KURT": 0.1852,\n    "SKEW": 0.948,\n    "KSTEST": 0.3053\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 462928.55,\n    "Consortium": 0.0,\n    "Tender": 309,\n    "Date": 1121385600,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.1136,\n    "SPD": 0.4116,\n    "DIFFP": 0.0416,\n    "RD": 2.4374,\n    "KURT": 0.1852,\n    "SKEW": 0.948,\n    "KSTEST": 0.3053\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 489066.75,\n    "Consortium": 0.0,\n    "Tender": 309,\n    "Date": 1121385600,\n    "Winner": 0.0,\n    "Number_bids": 11,\n    "CV": 0.1136,\n    "SPD": 0.4116,\n    "DIFFP": 0.0416,\n    "RD": 2.4374,\n    "KURT": 0.1852,\n    "SKEW": 0.948,\n    "KSTEST": 0.3053\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 443221.6,\n    "Consortium": 2.0,\n    "Tender": 311,\n    "Date": 1124841600,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0863,\n    "SPD": 0.3151,\n    "DIFFP": 0.0984,\n    "RD": 1.8549,\n    "KURT": 1.1421,\n    "SKEW": -1.417,\n    "KSTEST": 0.5144\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 458972.1,\n    "Consortium": 0.0,\n    "Tender": 311,\n    "Date": 1124841600,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0863,\n    "SPD": 0.3151,\n    "DIFFP": 0.0984,\n    "RD": 1.8549,\n    "KURT": 1.1421,\n    "SKEW": -1.417,\n    "KSTEST": 0.5144\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 442229.55,\n    "Consortium": 1.0,\n    "Tender": 311,\n    "Date": 1124841600,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0863,\n    "SPD": 0.3151,\n    "DIFFP": 0.0984,\n    "RD": 1.8549,\n    "KURT": 1.1421,\n    "SKEW": -1.417,\n    "KSTEST": 0.5144\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 411946.6,\n    "Consortium": 0.0,\n    "Tender": 311,\n    "Date": 1124841600,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0863,\n    "SPD": 0.3151,\n    "DIFFP": 0.0984,\n    "RD": 1.8549,\n    "KURT": 1.1421,\n    "SKEW": -1.417,\n    "KSTEST": 0.5144\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 348994.7,\n    "Consortium": 0.0,\n    "Tender": 311,\n    "Date": 1124841600,\n    "Winner": 1.0,\n    "Number_bids": 9,\n    "CV": 0.0863,\n    "SPD": 0.3151,\n    "DIFFP": 0.0984,\n    "RD": 1.8549,\n    "KURT": 1.1421,\n    "SKEW": -1.417,\n    "KSTEST": 0.5144\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 443221.6,\n    "Consortium": 2.0,\n    "Tender": 311,\n    "Date": 1124841600,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0863,\n    "SPD": 0.3151,\n    "DIFFP": 0.0984,\n    "RD": 1.8549,\n    "KURT": 1.1421,\n    "SKEW": -1.417,\n    "KSTEST": 0.5144\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 383335.75,\n    "Consortium": 0.0,\n    "Tender": 311,\n    "Date": 1124841600,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0863,\n    "SPD": 0.3151,\n    "DIFFP": 0.0984,\n    "RD": 1.8549,\n    "KURT": 1.1421,\n    "SKEW": -1.417,\n    "KSTEST": 0.5144\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 450656.8,\n    "Consortium": 0.0,\n    "Tender": 311,\n    "Date": 1124841600,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0863,\n    "SPD": 0.3151,\n    "DIFFP": 0.0984,\n    "RD": 1.8549,\n    "KURT": 1.1421,\n    "SKEW": -1.417,\n    "KSTEST": 0.5144\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 442229.55,\n    "Consortium": 1.0,\n    "Tender": 311,\n    "Date": 1124841600,\n    "Winner": 0.0,\n    "Number_bids": 9,\n    "CV": 0.0863,\n    "SPD": 0.3151,\n    "DIFFP": 0.0984,\n    "RD": 1.8549,\n    "KURT": 1.1421,\n    "SKEW": -1.417,\n    "KSTEST": 0.5144\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 1056202.8,\n    "Consortium": 0.0,\n    "Tender": 314,\n    "Date": 1125619200,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0487,\n    "SPD": 0.1288,\n    "DIFFP": 0.0483,\n    "RD": 3.5652,\n    "KURT": 1.8034,\n    "SKEW": 1.3974,\n    "KSTEST": 0.5\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 935685.85,\n    "Consortium": 1.0,\n    "Tender": 314,\n    "Date": 1125619200,\n    "Winner": 1.0,\n    "Number_bids": 6,\n    "CV": 0.0487,\n    "SPD": 0.1288,\n    "DIFFP": 0.0483,\n    "RD": 3.5652,\n    "KURT": 1.8034,\n    "SKEW": 1.3974,\n    "KSTEST": 0.5\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 980900.45,\n    "Consortium": 2.0,\n    "Tender": 314,\n    "Date": 1125619200,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0487,\n    "SPD": 0.1288,\n    "DIFFP": 0.0483,\n    "RD": 3.5652,\n    "KURT": 1.8034,\n    "SKEW": 1.3974,\n    "KSTEST": 0.5\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 935685.85,\n    "Consortium": 1.0,\n    "Tender": 314,\n    "Date": 1125619200,\n    "Winner": 1.0,\n    "Number_bids": 6,\n    "CV": 0.0487,\n    "SPD": 0.1288,\n    "DIFFP": 0.0483,\n    "RD": 3.5652,\n    "KURT": 1.8034,\n    "SKEW": 1.3974,\n    "KSTEST": 0.5\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 935685.85,\n    "Consortium": 1.0,\n    "Tender": 314,\n    "Date": 1125619200,\n    "Winner": 1.0,\n    "Number_bids": 6,\n    "CV": 0.0487,\n    "SPD": 0.1288,\n    "DIFFP": 0.0483,\n    "RD": 3.5652,\n    "KURT": 1.8034,\n    "SKEW": 1.3974,\n    "KSTEST": 0.5\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 980900.45,\n    "Consortium": 2.0,\n    "Tender": 314,\n    "Date": 1125619200,\n    "Winner": 0.0,\n    "Number_bids": 6,\n    "CV": 0.0487,\n    "SPD": 0.1288,\n    "DIFFP": 0.0483,\n    "RD": 3.5652,\n    "KURT": 1.8034,\n    "SKEW": 1.3974,\n    "KSTEST": 0.5\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2254272.75,\n    "Consortium": 1.0,\n    "Tender": 325,\n    "Date": 1138320000,\n    "Winner": 1.0,\n    "Number_bids": 8,\n    "CV": 0.0204,\n    "SPD": 0.0502,\n    "DIFFP": 0.0194,\n    "RD": 1.5488,\n    "KURT": -0.9201,\n    "SKEW": 0.6955,\n    "KSTEST": 0.375\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2367388.3,\n    "Consortium": 3.0,\n    "Tender": 325,\n    "Date": 1138320000,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0204,\n    "SPD": 0.0502,\n    "DIFFP": 0.0194,\n    "RD": 1.5488,\n    "KURT": -0.9201,\n    "SKEW": 0.6955,\n    "KSTEST": 0.375\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2254272.75,\n    "Consortium": 1.0,\n    "Tender": 325,\n    "Date": 1138320000,\n    "Winner": 1.0,\n    "Number_bids": 8,\n    "CV": 0.0204,\n    "SPD": 0.0502,\n    "DIFFP": 0.0194,\n    "RD": 1.5488,\n    "KURT": -0.9201,\n    "SKEW": 0.6955,\n    "KSTEST": 0.375\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2297901.3,\n    "Consortium": 2.0,\n    "Tender": 325,\n    "Date": 1138320000,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0204,\n    "SPD": 0.0502,\n    "DIFFP": 0.0194,\n    "RD": 1.5488,\n    "KURT": -0.9201,\n    "SKEW": 0.6955,\n    "KSTEST": 0.375\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2297901.3,\n    "Consortium": 2.0,\n    "Tender": 325,\n    "Date": 1138320000,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0204,\n    "SPD": 0.0502,\n    "DIFFP": 0.0194,\n    "RD": 1.5488,\n    "KURT": -0.9201,\n    "SKEW": 0.6955,\n    "KSTEST": 0.375\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2297901.3,\n    "Consortium": 2.0,\n    "Tender": 325,\n    "Date": 1138320000,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0204,\n    "SPD": 0.0502,\n    "DIFFP": 0.0194,\n    "RD": 1.5488,\n    "KURT": -0.9201,\n    "SKEW": 0.6955,\n    "KSTEST": 0.375\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2367388.3,\n    "Consortium": 3.0,\n    "Tender": 325,\n    "Date": 1138320000,\n    "Winner": 0.0,\n    "Number_bids": 8,\n    "CV": 0.0204,\n    "SPD": 0.0502,\n    "DIFFP": 0.0194,\n    "RD": 1.5488,\n    "KURT": -0.9201,\n    "SKEW": 0.6955,\n    "KSTEST": 0.375\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 2254272.75,\n    "Consortium": 1.0,\n    "Tender": 325,\n    "Date": 1138320000,\n    "Winner": 1.0,\n    "Number_bids": 8,\n    "CV": 0.0204,\n    "SPD": 0.0502,\n    "DIFFP": 0.0194,\n    "RD": 1.5488,\n    "KURT": -0.9201,\n    "SKEW": 0.6955,\n    "KSTEST": 0.375\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 549476.7,\n    "Consortium": 1.0,\n    "Tender": 329,\n    "Date": 1140134400,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.1517,\n    "SPD": 0.5787,\n    "DIFFP": 0.044,\n    "RD": 0.96,\n    "KURT": 2.1384,\n    "SKEW": 1.4855,\n    "KSTEST": 0.4448\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 821859.0,\n    "Consortium": 0.0,\n    "Tender": 329,\n    "Date": 1140134400,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.1517,\n    "SPD": 0.5787,\n    "DIFFP": 0.044,\n    "RD": 0.96,\n    "KURT": 2.1384,\n    "SKEW": 1.4855,\n    "KSTEST": 0.4448\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 640472.85,\n    "Consortium": 0.0,\n    "Tender": 329,\n    "Date": 1140134400,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.1517,\n    "SPD": 0.5787,\n    "DIFFP": 0.044,\n    "RD": 0.96,\n    "KURT": 2.1384,\n    "SKEW": 1.4855,\n    "KSTEST": 0.4448\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 567362.45,\n    "Consortium": 0.0,\n    "Tender": 329,\n    "Date": 1140134400,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.1517,\n    "SPD": 0.5787,\n    "DIFFP": 0.044,\n    "RD": 0.96,\n    "KURT": 2.1384,\n    "SKEW": 1.4855,\n    "KSTEST": 0.4448\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 565052.8,\n    "Consortium": 0.0,\n    "Tender": 329,\n    "Date": 1140134400,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.1517,\n    "SPD": 0.5787,\n    "DIFFP": 0.044,\n    "RD": 0.96,\n    "KURT": 2.1384,\n    "SKEW": 1.4855,\n    "KSTEST": 0.4448\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 543513.4,\n    "Consortium": 0.0,\n    "Tender": 329,\n    "Date": 1140134400,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.1517,\n    "SPD": 0.5787,\n    "DIFFP": 0.044,\n    "RD": 0.96,\n    "KURT": 2.1384,\n    "SKEW": 1.4855,\n    "KSTEST": 0.4448\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 549476.7,\n    "Consortium": 1.0,\n    "Tender": 329,\n    "Date": 1140134400,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.1517,\n    "SPD": 0.5787,\n    "DIFFP": 0.044,\n    "RD": 0.96,\n    "KURT": 2.1384,\n    "SKEW": 1.4855,\n    "KSTEST": 0.4448\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 520595.7,\n    "Consortium": 0.0,\n    "Tender": 329,\n    "Date": 1140134400,\n    "Winner": 1.0,\n    "Number_bids": 10,\n    "CV": 0.1517,\n    "SPD": 0.5787,\n    "DIFFP": 0.044,\n    "RD": 0.96,\n    "KURT": 2.1384,\n    "SKEW": 1.4855,\n    "KSTEST": 0.4448\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 684517.65,\n    "Consortium": 0.0,\n    "Tender": 329,\n    "Date": 1140134400,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.1517,\n    "SPD": 0.5787,\n    "DIFFP": 0.044,\n    "RD": 0.96,\n    "KURT": 2.1384,\n    "SKEW": 1.4855,\n    "KSTEST": 0.4448\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 655785.95,\n    "Consortium": 0.0,\n    "Tender": 329,\n    "Date": 1140134400,\n    "Winner": 0.0,\n    "Number_bids": 10,\n    "CV": 0.1517,\n    "SPD": 0.5787,\n    "DIFFP": 0.044,\n    "RD": 0.96,\n    "KURT": 2.1384,\n    "SKEW": 1.4855,\n    "KSTEST": 0.4448\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 209196.4,\n    "Consortium": 0.0,\n    "Tender": 330,\n    "Date": 1140998400,\n    "Winner": 0.0,\n    "Number_bids": 4,\n    "CV": 0.2066,\n    "SPD": 0.6319,\n    "DIFFP": 0.206,\n    "RD": 5.3273,\n    "KURT": 1.7556,\n    "SKEW": 0.8949,\n    "KSTEST": 0.3368\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 283091.4,\n    "Consortium": 0.0,\n    "Tender": 330,\n    "Date": 1140998400,\n    "Winner": 0.0,\n    "Number_bids": 4,\n    "CV": 0.2066,\n    "SPD": 0.6319,\n    "DIFFP": 0.206,\n    "RD": 5.3273,\n    "KURT": 1.7556,\n    "SKEW": 0.8949,\n    "KSTEST": 0.3368\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 173468.95,\n    "Consortium": 0.0,\n    "Tender": 330,\n    "Date": 1140998400,\n    "Winner": 1.0,\n    "Number_bids": 4,\n    "CV": 0.2066,\n    "SPD": 0.6319,\n    "DIFFP": 0.206,\n    "RD": 5.3273,\n    "KURT": 1.7556,\n    "SKEW": 0.8949,\n    "KSTEST": 0.3368\n}'} 
+Responda 0 para não e 1 para sim. 
+ Os dados a seguir, no formato JSON, são de uma linha licitação. Analise se esse registro caracteriza uma situação de conluio.
+        {'{\n    "Bid_value": 218761.55,\n    "Consortium": 0.0,\n    "Tender": 330,\n    "Date": 1140998400,\n    "Winner": 0.0,\n    "Number_bids": 4,\n    "CV": 0.2066,\n    "SPD": 0.6319,\n    "DIFFP": 0.206,\n    "RD": 5.3273,\n    "KURT": 1.7556,\n    "SKEW": 0.8949,\n    "KSTEST": 0.3368\n}'} 
+Responda 0 para não e 1 para sim. 
